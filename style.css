@@ -1,0 +1,431 @@
+/* Couleurs principales inspirées du logo du Lycée Gustave Eiffel */
+:root {
+    --rouge-eiffel: #c94a38;
+    --rouge-fonce: #a33728;
+    --gris-texte: #222222;
+    --gris-secondaire: #555555;
+    --gris-fond: #f4f4f4;
+    --gris-bordure: #dddddd;
+    --blanc: #ffffff;
+}
+
+/* Réinitialisation simple */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--gris-texte);
+    background-color: var(--gris-fond);
+    line-height: 1.6;
+}
+
+/* Conteneur centré pour limiter la largeur sur grands écrans */
+.conteneur {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* --- EN-TÊTE ET NAVIGATION --- */
+header {
+    background-color: var(--blanc);
+    border-bottom: 3px solid var(--rouge-eiffel);
+}
+
+.barre-info {
+    background-color: #2b2b2b;
+    color: var(--blanc);
+    font-size: 0.85rem;
+    padding: 6px 0;
+}
+
+.barre-info .conteneur {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.entete-principal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.logo {
+    height: 75px;
+    width: auto;
+}
+
+.titre-site h1 {
+    color: var(--rouge-eiffel);
+    font-size: 1.8rem;
+    margin-bottom: 4px;
+}
+
+.titre-site p {
+    color: var(--gris-secondaire);
+    font-size: 1rem;
+}
+
+nav {
+    background-color: var(--rouge-eiffel);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    color: var(--blanc);
+    text-decoration: none;
+    padding: 12px 18px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    background-color: var(--rouge-fonce);
+}
+
+/* --- CONTENU PRINCIPAL --- */
+main {
+    padding: 25px 0;
+}
+
+.bloc-section {
+    background-color: var(--blanc);
+    border: 1px solid var(--gris-bordure);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.bloc-section h2 {
+    color: var(--rouge-eiffel);
+    font-size: 1.4rem;
+    border-bottom: 2px solid var(--rouge-eiffel);
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+}
+
+.intro-section {
+    color: var(--gris-secondaire);
+    margin-bottom: 18px;
+}
+
+/* --- SECTION PRÉSENTATION, ASSO ET VIDÉO --- */
+.grille-presentation {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.grille-presentation p {
+    margin-bottom: 12px;
+}
+
+.liste-points {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.liste-points li {
+    margin-bottom: 6px;
+}
+
+/* Encadré association ASIO */
+.encadre-asso {
+    margin-top: 16px;
+    padding: 12px 14px;
+    background-color: #f9ecea;
+    border-left: 4px solid var(--rouge-eiffel);
+    font-size: 0.95rem;
+}
+
+.encadre-asso a {
+    color: var(--rouge-fonce);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.encadre-photo {
+    border: 1px solid var(--gris-bordure);
+    background-color: var(--gris-fond);
+    padding: 8px;
+    text-align: center;
+}
+
+.encadre-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.encadre-photo figcaption {
+    font-size: 0.85rem;
+    color: var(--gris-secondaire);
+    margin-top: 8px;
+}
+
+/* Lecteur vidéo YouTube responsive */
+.bloc-video {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--gris-bordure);
+}
+
+.bloc-video h3 {
+    font-size: 1.15rem;
+    color: var(--gris-texte);
+    margin-bottom: 12px;
+}
+
+.conteneur-video {
+    max-width: 760px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--gris-bordure);
+    background-color: #000000;
+}
+
+.conteneur-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.lien-video-secours {
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--gris-secondaire);
+    margin-top: 8px;
+}
+
+.lien-video-secours a {
+    color: var(--rouge-eiffel);
+}
+
+/* --- SECTION SEMESTRES, TABLEAUX ET AP --- */
+.navigation-semestres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.navigation-semestres a {
+    background-color: var(--gris-fond);
+    color: var(--gris-texte);
+    border: 1px solid var(--gris-bordure);
+    padding: 8px 14px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.navigation-semestres a:hover {
+    background-color: var(--rouge-eiffel);
+    color: var(--blanc);
+    border-color: var(--rouge-eiffel);
+}
+
+.carte-semestre {
+    margin-bottom: 32px;
+}
+
+.entete-semestre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #f9ecea;
+    border-left: 4px solid var(--rouge-eiffel);
+    padding: 10px 14px;
+    margin-bottom: 10px;
+}
+
+.entete-semestre h3 {
+    font-size: 1.15rem;
+    color: var(--gris-texte);
+}
+
+.badge-pp {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--rouge-fonce);
+}
+
+.note-semestre {
+    font-size: 0.95rem;
+    color: var(--gris-secondaire);
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    background-color: var(--blanc);
+}
+
+th, td {
+    border: 1px solid var(--gris-bordure);
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2b2b2b;
+    color: var(--blanc);
+}
+
+/* Style des cellules professeurs regroupées avec rowspan */
+.cellule-prof {
+    font-weight: 700;
+    background-color: #fafafa;
+    vertical-align: middle;
+    width: 24%;
+}
+
+/* Encadré des Ateliers de Professionnalisation (AP) */
+.encadre-ap {
+    background-color: #f9f9f9;
+    border: 1px solid var(--gris-bordure);
+    border-top: none;
+    padding: 12px 15px;
+}
+
+.encadre-ap h4 {
+    font-size: 0.98rem;
+    color: var(--rouge-eiffel);
+    margin-bottom: 8px;
+}
+
+.liste-badges-ap {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.liste-badges-ap li {
+    background-color: var(--blanc);
+    border: 1px solid var(--gris-bordure);
+    border-left: 3px solid var(--rouge-eiffel);
+    padding: 5px 10px;
+    font-size: 0.9rem;
+}
+
+/* --- SECTION EXAMENS (E4, E5, E6) --- */
+.grille-examens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.carte-examen {
+    border: 1px solid var(--gris-bordure);
+    border-top: 4px solid var(--rouge-eiffel);
+    padding: 16px;
+    background-color: #fcfcfc;
+}
+
+.entete-examen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.entete-examen h3 {
+    color: var(--rouge-eiffel);
+    font-size: 1.2rem;
+}
+
+.coeff {
+    background-color: var(--rouge-eiffel);
+    color: var(--blanc);
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 3px 8px;
+}
+
+.carte-examen h4 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: var(--gris-texte);
+}
+
+.carte-examen ul {
+    margin-left: 18px;
+    font-size: 0.92rem;
+}
+
+.carte-examen li {
+    margin-bottom: 8px;
+}
+
+/* --- MENTIONS LÉGALES --- */
+.contenu-legal h3 {
+    font-size: 1.05rem;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: var(--gris-texte);
+}
+
+.contenu-legal p {
+    font-size: 0.92rem;
+    color: var(--gris-secondaire);
+    margin-bottom: 10px;
+}
+
+/* --- PIED DE PAGE --- */
+footer {
+    background-color: #2b2b2b;
+    color: var(--blanc);
+    padding: 18px 0;
+    font-size: 0.9rem;
+}
+
+.contenu-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer a {
+    color: var(--blanc);
+    text-decoration: underline;
+}
+
+/* --- ADAPTATION MOBILE / TABLETTE --- */
+@media (max-width: 850px) {
+    .grille-presentation {
+        grid-template-columns: 1fr;
+    }
+
+    .grille-examens {
+        grid-template-columns: 1fr;
+    }
+
+    .entete-principal {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
