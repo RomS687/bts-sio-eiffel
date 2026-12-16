@@ -13,453 +13,562 @@
 </head>
 <body>
 
-    <!-- Barre de navigation fixe -->
-    <nav class="navbar">
+    <!-- Barre de navigation fixe (fonctionnement multi-pages type Google Sites) -->
+    <nav class="navbar" aria-label="Navigation principale">
         <div class="nav-container">
-            <a href="#accueil" class="nav-logo">
+            <a href="#accueil" class="nav-logo" data-page="accueil">
                 <span class="logo-mark" aria-hidden="true"></span>
                 Roméo Dive <span>// SISR</span>
             </a>
             <ul class="nav-links">
-                <li><a href="#qui-suis-je">Qui suis-je ?</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#realisations">Réalisations E4</a></li>
-                <li><a href="#veille">Veille</a></li>
-                <li><a href="#documents">Documents E4</a></li>
+                <li><a href="#accueil" data-page="accueil" class="is-active">Accueil</a></li>
+                <li><a href="#qui-suis-je" data-page="qui-suis-je">Qui suis-je ?</a></li>
+                <li><a href="#competences" data-page="competences">Compétences</a></li>
+                <li><a href="#realisations" data-page="realisations">Réalisations E4</a></li>
+                <li><a href="#veille" data-page="veille">Veille</a></li>
+                <li><a href="#documents" data-page="documents">Documents E4</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- En-tête Hero -->
-    <header id="accueil" class="hero">
-        <div class="container hero-layout">
-            <div class="hero-main">
-                <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
-                <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
-                <p class="hero-subtitle">
-                    Étudiant en 2ᵉ année de BTS SIO au Lycée Gustave Eiffel (Bordeaux). 
-                    Je recherche une alternance pour septembre 2027 afin de poursuivre vers le métier d'architecte réseaux et cybersécurité.
-                </p>
-                <div class="hero-actions">
-                    <a href="#realisations" class="btn btn-primary">Explorer mes réalisations E4</a>
-                    <a href="#documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
+    <!-- =====================================================================
+         PAGE 1 : ACCUEIL
+         ===================================================================== -->
+    <div id="page-accueil" class="page-view is-active">
+        <header class="hero">
+            <div class="container hero-layout">
+                <div class="hero-main">
+                    <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
+                    <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
+                    <p class="hero-subtitle">
+                        Étudiant en 2ᵉ année de BTS SIO au Lycée Gustave Eiffel (Bordeaux). 
+                        Je recherche une alternance pour septembre 2027 afin de poursuivre vers le métier d'architecte réseaux et cybersécurité.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#realisations" data-page="realisations" class="btn btn-primary">Explorer mes réalisations E4</a>
+                        <a href="#qui-suis-je" data-page="qui-suis-je" class="btn btn-secondary">Découvrir mon parcours</a>
+                        <a href="#documents" data-page="documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
+                    </div>
                 </div>
             </div>
-        </div>
+            <div class="tapa-divider" aria-hidden="true"></div>
+        </header>
 
-        <!-- Frise géométrique inspirée du tapa -->
-        <div class="tapa-divider" aria-hidden="true"></div>
-    </header>
-
-    <main class="container">
-
-        <!-- Section 01 : Qui suis-je ? (Parcours, Projet Pro & Galerie Nouvelle-Calédonie) -->
-        <section id="qui-suis-je" class="section">
+        <main class="container home-overview">
             <div class="section-header">
-                <span class="section-index">01</span>
-                <h2>Qui suis-je ?</h2>
-            </div>
-
-            <div class="card profil-grid">
-                <div class="profil-story">
-                    <h3>Parcours académique</h3>
-                    <p>
-                        Titulaire d'un <strong>Baccalauréat Général</strong> (spécialités Sciences de l'Ingénieur et Physique-Chimie, option Mathématiques Complémentaires) obtenu au Lycée du Mont-Dore en Nouvelle-Calédonie (2024), j'ai validé un premier semestre de <strong>Licence Informatique</strong> à l'Université de la Nouvelle-Calédonie avant de rejoindre Bordeaux pour suivre le <strong>BTS SIO option SISR</strong> au Lycée Gustave Eiffel (2025–2027), une formation concrète et tournée vers la pratique des infrastructures.
-                    </p>
-                    <p class="distinction-note">
-                        <strong>Résultats :</strong> Félicitations du conseil de classe aux semestres S1, S2 et S3.
-                    </p>
-                    <h3>Projet d'alternance — Septembre 2027</h3>
-                    <p>
-                        Je recherche un contrat d'apprentissage sur la métropole bordelaise en administration systèmes, réseaux ou cybersécurité pour intégrer le <strong>cycle ingénieur Réseaux & Informatique de l'ENSEIRB-MATMECA</strong> (3 ans) ou, à défaut, une formation Bac+3 en 1 an (<strong>Licence Pro ADSILLH</strong> à l'Université de Bordeaux ou <strong>BUT R&T parcours ASUR</strong> à l'IUT des Pays de l'Adour).
-                    </p>
-                </div>
-
-                <aside class="profil-infos">
-                    <div class="infos-header">Fiche signalétique</div>
-                    <ul>
-                        <li><strong>Origine :</strong> Nouvelle-Calédonie</li>
-                        <li><strong>Mobilité :</strong> Bordeaux et métropole bordelaise (33)</li>
-                        <li><strong>Formation :</strong> BTS SIO SISR (2025–2027)</li>
-                        <li><strong>Distinction :</strong> Félicitations (S1, S2, S3)</li>
-                        <li><strong>E-mail :</strong> <a href="mailto:romeodive.pro@gmail.com">romeodive.pro@gmail.com</a></li>
-                        <li><strong>Téléphone :</strong> 06 59 05 80 62</li>
-                        <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/romeo-dive" target="_blank" rel="noopener noreferrer">linkedin.com/in/romeo-dive</a></li>
-                    </ul>
-                </aside>
-            </div>
-
-            <!-- Galerie photo Nouvelle-Calédonie -->
-            <div class="nc-gallery-block">
-                <h3 class="gallery-title">Nouvelle-Calédonie</h3>
-                <div class="nc-gallery-grid">
-                    <figure class="nc-photo-card">
-                        <div class="nc-photo-viewport">
-                            <img src="images/nc-dumbea.jpg" alt="Rivière de la Dumbéa et terre rouge en Nouvelle-Calédonie" loading="lazy">
-                        </div>
-                        <figcaption>Rivière de la Dumbéa — Nouvelle-Calédonie</figcaption>
-                    </figure>
-
-                    <figure class="nc-photo-card">
-                        <div class="nc-photo-viewport">
-                            <img src="images/nc-ile.jpg" alt="Route côtière bordée de pins colonnaires à l'Île des Pins" loading="lazy">
-                        </div>
-                        <figcaption>Île des Pins — Nouvelle-Calédonie</figcaption>
-                    </figure>
-
-                    <figure class="nc-photo-card">
-                        <div class="nc-photo-viewport">
-                            <img src="images/nc-mare.jpg" alt="Falaises coralliennes et lagon de Maré aux Îles Loyauté" loading="lazy">
-                        </div>
-                        <figcaption>Maré — Îles Loyauté</figcaption>
-                    </figure>
-
-                    <figure class="nc-photo-card">
-                        <div class="nc-photo-viewport">
-                            <img src="images/nc-veau.jpg" alt="Cœur de Voh en Province Nord, Nouvelle-Calédonie" loading="lazy">
-                        </div>
-                        <figcaption>Cœur de Voh — Province Nord</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 02 : Compétences & Certifications -->
-        <section id="competences" class="section">
-            <div class="section-header">
-                <span class="section-index">02</span>
-                <h2>Compétences Techniques & Certifications</h2>
+                <span class="section-index">00</span>
+                <h2>Accès rapide au portfolio</h2>
             </div>
             <div class="grid-3">
-                <div class="card skill-card">
-                    <span class="card-num">DOMAINE A</span>
-                    <h3>Systèmes, Virtualisation & Conteneurs</h3>
-                    <ul class="tag-list">
-                        <li>Windows Server (2025) & postes clients Windows</li>
-                        <li>Linux (Debian 12, Ubuntu, Kali)</li>
-                        <li>Virtualisation : Proxmox, VirtualBox</li>
-                        <li>Scripting & Conteneurisation : PowerShell, Bash, Docker</li>
-                    </ul>
-                </div>
-                <div class="card skill-card">
-                    <span class="card-num">DOMAINE B</span>
-                    <h3>Annuaires, Droits & Réseaux</h3>
-                    <ul class="tag-list">
-                        <li>Windows / Samba Active Directory, OU, GPO, LDAPS</li>
-                        <li>Administration Google Workspace (Drive, Agenda)</li>
-                        <li>Modèle OSI, TCP/IP, VLAN, routage, SNAT/DNAT</li>
-                        <li>Services : DNS (Bind9), DHCP (Kea), NTP, SSH, SFTP, vsFTPd, LAMP, HAProxy</li>
-                    </ul>
-                </div>
-                <div class="card skill-card">
-                    <span class="card-num">DOMAINE C</span>
-                    <h3>Sécurité, Haute Disponibilité & ITIL</h3>
-                    <ul class="tag-list">
-                        <li>Pare-feux pfSense / OPNsense, DMZ hiérarchisée</li>
-                        <li>VPN (OpenVPN) & PKI privée (certificats X.509)</li>
-                        <li>Haute disponibilité (Corosync / Pacemaker) & analyse réseau (Wireshark, Nmap)</li>
-                        <li>Gestion de projet agile (Trello), support N1/N2, veille RSS</li>
-                    </ul>
-                </div>
+                <a href="#qui-suis-je" data-page="qui-suis-je" class="card nav-card">
+                    <span class="card-num">01 // PROFIL</span>
+                    <h3>Qui suis-je ?</h3>
+                    <p>Mon histoire depuis la Nouvelle-Calédonie, mes passions, mon parcours scolaire et mon projet d'alternance pour 2027.</p>
+                    <span class="card-cta">Ouvrir la page →</span>
+                </a>
+                <a href="#competences" data-page="competences" class="card nav-card">
+                    <span class="card-num">02 // TECHNIQUE</span>
+                    <h3>Compétences & Certifications</h3>
+                    <p>Administration Windows Server et Linux, réseaux, sécurité (pfSense, PKI, VPN) et certifications Cisco, ANSSI et Microsoft.</p>
+                    <span class="card-cta">Ouvrir la page →</span>
+                </a>
+                <a href="#realisations" data-page="realisations" class="card nav-card">
+                    <span class="card-num">03 // ÉPREUVE E4</span>
+                    <h3>Réalisations Professionnelles</h3>
+                    <p>Ateliers de professionnalisation (AP 2.1 à 4.1), missions de stage chez Groupe Cassous et projets personnels (NAS, veille).</p>
+                    <span class="card-cta">Ouvrir la page →</span>
+                </a>
             </div>
+        </main>
+    </div>
 
-            <!-- Bloc Certifications -->
-            <div class="card certif-box">
-                <h3>Certifications & Formations complémentaires</h3>
+    <!-- =====================================================================
+         PAGE 2 : QUI SUIS-JE ?
+         ===================================================================== -->
+    <div id="page-qui-suis-je" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <span class="section-index">01</span>
+                    <h2>Qui suis-je ?</h2>
+                </div>
+
+                <!-- Récit personnel & Fiche signalétique -->
+                <div class="card profil-grid">
+                    <div class="profil-story">
+                        <h3>Pour en connaître un peu plus sur moi</h3>
+                        <p>
+                            Originaire de <strong>Nouvelle-Calédonie</strong>, j'ai grandi dans un cadre calme, au pied de la montagne et au bord de la mer. C'est là que j'ai découvert ma passion pour l'informatique grâce à mon père, en explorant ensemble le montage de machines et le dépannage matériel.
+                        </p>
+                        <p>
+                            Cette curiosité de comprendre comment fonctionnent les systèmes de l'intérieur ne m'a plus quitté : du démontage d'ordinateurs à l'administration de serveurs et de réseaux sécurisés, j'aime apprendre par la pratique, tester des architectures et rester à jour sur l'évolution des technologies.
+                        </p>
+                        <p>
+                            Après le lycée au Mont-Dore et un premier passage à l'université à Nouméa, j'ai choisi de venir m'installer à <strong>Bordeaux</strong> pour suivre une formation concrète et exigeante tournée vers les infrastructures.
+                        </p>
+                    </div>
+
+                    <aside class="profil-infos">
+                        <div class="infos-header">En bref</div>
+                        <ul>
+                            <li><strong>Origine :</strong> Nouvelle-Calédonie</li>
+                            <li><strong>Ville actuelle :</strong> Bordeaux (33)</li>
+                            <li><strong>Formation :</strong> BTS SIO SISR (2025–2027)</li>
+                            <li><strong>Distinction :</strong> Félicitations (S1, S2, S3)</li>
+                            <li><strong>Objectif 2027 :</strong> Alternance Réseaux & Cybersécurité</li>
+                            <li><strong>E-mail :</strong> <a href="mailto:romeodive.pro@gmail.com">romeodive.pro@gmail.com</a></li>
+                            <li><strong>Téléphone :</strong> 06 59 05 80 62</li>
+                            <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/romeo-dive" target="_blank" rel="noopener noreferrer">linkedin.com/in/romeo-dive</a></li>
+                        </ul>
+                    </aside>
+                </div>
+
+                <!-- Passions, centres d'intérêt & voyages -->
+                <div class="bio-subsection">
+                    <h3 class="category-title">Passions, centres d'intérêt & ouverture</h3>
+                    <div class="grid-2">
+                        <div class="card interest-card">
+                            <span class="card-num">PASSION 01</span>
+                            <h4>Hardware, montage PC & Homelab</h4>
+                            <p>Assembler mes propres configurations PC, optimiser le matériel et maintenir un serveur NAS personnel à domicile font partie de mes activités favorites pour expérimenter en continu hors des cours.</p>
+                        </div>
+
+                        <div class="card interest-card">
+                            <span class="card-num">PASSION 02</span>
+                            <h4>Voyages & découverte</h4>
+                            <p>Vivre entre le Pacifique Sud et l'Europe m'a donné le goût de la découverte et de l'adaptation : de la Nouvelle-Calédonie à mon installation à Bordeaux, en passant par des escapades culturelles comme Londres.</p>
+                        </div>
+
+                        <div class="card interest-card">
+                            <span class="card-num">PASSION 03</span>
+                            <h4>Musique & Photographie</h4>
+                            <p>Je pratique la guitare comme espace de créativité au quotidien, et j'aime capturer les paysages naturels ou l'architecture urbaine en photographie lors de mes déplacements.</p>
+                        </div>
+
+                        <div class="card interest-card">
+                            <span class="card-num">PASSION 04</span>
+                            <h4>Sport & Esprit d'équipe</h4>
+                            <p>Entre l'entraînement sportif régulier et les jeux vidéo compétitifs sur PC, je cultive la régularité, le sang-froid et la communication en équipe.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parcours académique & Projet d'alternance -->
+                <div class="bio-subsection">
+                    <h3 class="category-title">Parcours académique & Projet professionnel</h3>
+                    <div class="grid-2">
+                        <div class="card parcours-card">
+                            <h4>Formation & Résultats</h4>
+                            <p>
+                                Titulaire d'un <strong>Baccalauréat Général</strong> (spécialités Sciences de l'Ingénieur et Physique-Chimie, option Mathématiques Complémentaires) obtenu au Lycée du Mont-Dore en Nouvelle-Calédonie (2024), j'ai validé un premier semestre de <strong>Licence Informatique</strong> à l'Université de la Nouvelle-Calédonie avant d'intégrer le <strong>BTS SIO option SISR</strong> au Lycée Gustave Eiffel à Bordeaux (2025–2027).
+                            </p>
+                            <p class="distinction-note">
+                                <strong>Résultats :</strong> Félicitations du conseil de classe aux semestres S1, S2 et S3.
+                            </p>
+                        </div>
+
+                        <div class="card parcours-card">
+                            <h4>Projet d'alternance — Septembre 2027</h4>
+                            <p>
+                                Je recherche un contrat d'apprentissage sur la métropole bordelaise en administration systèmes, réseaux ou cybersécurité pour intégrer le <strong>cycle ingénieur Réseaux & Informatique de l'ENSEIRB-MATMECA</strong> (3 ans) ou, à défaut, une formation Bac+3 en 1 an (<strong>Licence Pro ADSILLH</strong> à l'Université de Bordeaux ou <strong>BUT R&T parcours ASUR</strong> à l'IUT des Pays de l'Adour).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Galerie photo Nouvelle-Calédonie -->
+                <div class="bio-subsection">
+                    <h3 class="category-title">Nouvelle-Calédonie</h3>
+                    <div class="nc-gallery-grid">
+                        <figure class="nc-photo-card">
+                            <div class="nc-photo-viewport">
+                                <img src="images/nc-dumbea.jpg" alt="Rivière de la Dumbéa et terre rouge en Nouvelle-Calédonie" loading="lazy">
+                            </div>
+                            <figcaption>Rivière de la Dumbéa — Nouvelle-Calédonie</figcaption>
+                        </figure>
+
+                        <figure class="nc-photo-card">
+                            <div class="nc-photo-viewport">
+                                <img src="images/nc-ile.jpg" alt="Route côtière bordée de pins colonnaires à l'Île des Pins" loading="lazy">
+                            </div>
+                            <figcaption>Île des Pins — Nouvelle-Calédonie</figcaption>
+                        </figure>
+
+                        <figure class="nc-photo-card">
+                            <div class="nc-photo-viewport">
+                                <img src="images/nc-mare.jpg" alt="Falaises coralliennes et lagon de Maré aux Îles Loyauté" loading="lazy">
+                            </div>
+                            <figcaption>Maré — Îles Loyauté</figcaption>
+                        </figure>
+
+                        <figure class="nc-photo-card">
+                            <div class="nc-photo-viewport">
+                                <img src="images/nc-veau.jpg" alt="Cœur de Voh en Province Nord, Nouvelle-Calédonie" loading="lazy">
+                            </div>
+                            <figcaption>Cœur de Voh — Province Nord</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 3 : COMPÉTENCES & CERTIFICATIONS
+         ===================================================================== -->
+    <div id="page-competences" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <span class="section-index">02</span>
+                    <h2>Compétences Techniques & Certifications</h2>
+                </div>
                 <div class="grid-3">
-                    <div class="certif-item">
-                        <strong class="certif-org">Cisco Networking Academy</strong>
-                        <p class="certif-detail">Networking Basics, Introduction to Cybersecurity, Cyber Threat Management, CCNA (en cours)</p>
+                    <div class="card skill-card">
+                        <span class="card-num">DOMAINE A</span>
+                        <h3>Systèmes, Virtualisation & Conteneurs</h3>
+                        <ul class="tag-list">
+                            <li>Windows Server (2025) & postes clients Windows</li>
+                            <li>Linux (Debian 12, Ubuntu, Kali)</li>
+                            <li>Virtualisation : Proxmox, VirtualBox</li>
+                            <li>Scripting & Conteneurisation : PowerShell, Bash, Docker</li>
+                        </ul>
                     </div>
-                    <div class="certif-item">
-                        <strong class="certif-org">ANSSI & CNIL</strong>
-                        <p class="certif-detail">MOOC SecNumacadémie, MOOC RGPD</p>
+                    <div class="card skill-card">
+                        <span class="card-num">DOMAINE B</span>
+                        <h3>Annuaires, Droits & Réseaux</h3>
+                        <ul class="tag-list">
+                            <li>Windows / Samba Active Directory, OU, GPO, LDAPS</li>
+                            <li>Administration Google Workspace (Drive, Agenda)</li>
+                            <li>Modèle OSI, TCP/IP, VLAN, routage, SNAT/DNAT</li>
+                            <li>Services : DNS (Bind9), DHCP (Kea), NTP, SSH, SFTP, vsFTPd, LAMP, HAProxy</li>
+                        </ul>
                     </div>
-                    <div class="certif-item">
-                        <strong class="certif-org">Microsoft</strong>
-                        <p class="certif-detail">AI Skills Fest 2026, MOOC Azure</p>
+                    <div class="card skill-card">
+                        <span class="card-num">DOMAINE C</span>
+                        <h3>Sécurité, Haute Disponibilité & ITIL</h3>
+                        <ul class="tag-list">
+                            <li>Pare-feux pfSense / OPNsense, DMZ hiérarchisée</li>
+                            <li>VPN (OpenVPN) & PKI privée (certificats X.509)</li>
+                            <li>Haute disponibilité (Corosync / Pacemaker) & analyse réseau (Wireshark, Nmap)</li>
+                            <li>Gestion de projet agile (Trello), support N1/N2, veille RSS</li>
+                        </ul>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- Section 03 : Réalisations E4 (Classées en 4 parties) -->
-        <section id="realisations" class="section">
-            <div class="section-header">
-                <span class="section-index">03</span>
-                <h2>Réalisations Professionnelles (Épreuve E4)</h2>
-            </div>
-            <p class="section-intro">Présentation structurée des situations professionnelles réalisées en formation, en milieu professionnel et dans le cadre de mes projets personnels.</p>
-
-            <!-- PARTIE 1 : EN COURS DE FORMATION -->
-            <h3 class="category-title">1. Réalisations en cours de formation (Ateliers de Professionnalisation)</h3>
-            <div class="grid-2">
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
-                        <h4>AP 2.1 — Projet Strife</h4>
+                <!-- Bloc Certifications -->
+                <div class="card certif-box">
+                    <h3>Certifications & Formations complémentaires</h3>
+                    <div class="grid-3">
+                        <div class="certif-item">
+                            <strong class="certif-org">Cisco Networking Academy</strong>
+                            <p class="certif-detail">Networking Basics, Introduction to Cybersecurity, Cyber Threat Management, CCNA (en cours)</p>
+                        </div>
+                        <div class="certif-item">
+                            <strong class="certif-org">ANSSI & CNIL</strong>
+                            <p class="certif-detail">MOOC SecNumacadémie, MOOC RGPD</p>
+                        </div>
+                        <div class="certif-item">
+                            <strong class="certif-org">Microsoft</strong>
+                            <p class="certif-detail">AI Skills Fest 2026, MOOC Azure</p>
+                        </div>
                     </div>
-                    <p>Modernisation de l'infrastructure réseau de la Maison des Ligues de Lorraine (segmentation en sous-réseaux distincts et DMZ) et déploiement sous Debian 12 des services essentiels : résolution de noms DNS (Bind9), cloud privé sécurisé (Nextcloud), gestion de tickets/helpdesk (GLPI) et DHCP (routeur Ubiquiti), avec interconnexion routée et administration SSH.</p>
-                    <div class="competences-e4">
-                        <span>Segmentation & DMZ</span>
-                        <span>Nextcloud & GLPI</span>
-                        <span>DNS (Bind9) & DHCP</span>
-                        <span>Debian 12</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap2-1-strife/Fiche_RP_AP2-1_Strife.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte CND / M2L</span>
-                        <h4>AP 2.2 — Aux Claviers Citoyens</h4>
-                    </div>
-                    <p>En tant que chef d'équipe, conception de l'architecture réseau virtualisée et déploiement d'un serveur d'application Linux (pile LAMP : Apache2, PHP 8.2, MariaDB, PhpMyAdmin) destiné à héberger une application de tournoi e-sport et de gestion des scores, accompagné du déploiement logiciel sur les postes clients.</p>
-                    <div class="competences-e4">
-                        <span>Pile LAMP (Apache2, PHP 8.2, MariaDB)</span>
-                        <span>Chef d'équipe</span>
-                        <span>Hébergement applicatif</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap2-2-aux-claviers-citoyens/Fiche_RP_AP2-2_Aux_Claviers_Citoyens.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
-                        <h4>AP 2.3 — Projet FlexOffice</h4>
-                    </div>
-                    <p>Mise en œuvre d'une solution de portabilité des dossiers utilisateurs sur postes Windows 10 en environnement Flex Office : déploiement d'un serveur FTP Linux Debian 12 (vsFTPd) et développement de scripts automatisés (PowerShell et Bash/Crontab) pour la sauvegarde/restauration de session, le nettoyage des profils inactifs et l'archivage hebdomadaire.</p>
-                    <div class="competences-e4">
-                        <span>Serveur FTP (vsFTPd)</span>
-                        <span>Scripts PowerShell & Bash</span>
-                        <span>Sauvegarde & Archivage</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap2-3-flexoffice/Fiche_RP_AP2-3_FlexOffice.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
-                        <h4>AP 2.4 — Projet Assiz</h4>
-                    </div>
-                    <p>En tant que chef d'équipe, prototypage d'une solution informatique nomade (infrastructure, SSID, isolation et DHCP) avec mise en place et validation du routage inter-réseaux et du Source NAT (SNAT) entre deux sous-réseaux, appuyés par un plan de tests d'intégration et une fiche recette.</p>
-                    <div class="competences-e4">
-                        <span>Routage & Source NAT</span>
-                        <span>Infrastructure nomade</span>
-                        <span>Chef d'équipe</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap2-4-assiz/Fiche_RP_AP2-4_Assiz.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
-                        <h4>AP 3.1 — Projet GPOPU</h4>
-                    </div>
-                    <p>Migration du contrôleur de domaine de GSB vers Windows Server 2025, structuration de l'annuaire Active Directory (OU) et déploiement de stratégies de groupe (GPO) optimisées par service (incluant le Wi-Fi WPA3), avec automatisation PowerShell (import CSV) et services centralisés DHCP, DNS primaire/secondaire et NTP via passerelles pfSense.</p>
-                    <div class="competences-e4">
-                        <span>Windows Server 2025 & AD</span>
-                        <span>Stratégies de groupe (GPO)</span>
-                        <span>Scripts PowerShell</span>
-                        <span>DNS / DHCP / pfSense</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap3-1-gpopu/Fiche_RP_AP3-1_GPOPU.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
-                        <h4>AP 3.2 — Projet Navajo</h4>
-                    </div>
-                    <p>Maquettage d'une infrastructure cloisonnée par VLAN (switch L3 HP et passerelle pfSense) exposant un service Web extranet sécurisé en HTTPS via reverse-proxy HAProxy aux visiteurs médicaux et développeurs. Déploiement d'une PKI privée (certificats X.509), d'un serveur DNS (Bind9) et DHCP dynamique (Kea-DHCP) sous Debian 12, ainsi que d'une authentification LDAPS (OpenLDAP).</p>
-                    <div class="competences-e4">
-                        <span>VLAN & Reverse-proxy HAProxy</span>
-                        <span>PKI privée & HTTPS</span>
-                        <span>Bind9 & Kea-DHCP</span>
-                        <span>LDAPS</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap3-2-navajo/Fiche_RP_AP3-2_Navajo.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-ap">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
-                        <h4>AP 4.1 — Projet DMZ</h4>
-                    </div>
-                    <p>Internalisation et sécurisation de l'application GLPI en architecture trois-tiers au sein d'une DMZ hiérarchisée (DMZ publique Web Apache2/PHP et DMZ privée bases de données MariaDB/MySQL) protégée par deux passerelles pare-feux pfSense, avec PKI interne, accès distants OpenVPN authentifiés par certificats clients et haute disponibilité.</p>
-                    <div class="competences-e4">
-                        <span>DMZ hiérarchisée (3-tiers)</span>
-                        <span>Pare-feux pfSense & OpenVPN</span>
-                        <span>GLPI Haute Disponibilité</span>
-                        <span>PKI</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap4-1-dmz/Fiche_RP_AP4-1_DMZ.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-            </div>
-
-            <!-- PARTIE 2 : EN MILIEU PROFESSIONNEL (1RE ANNÉE) -->
-            <h3 class="category-title">2. Réalisations en milieu professionnel en cours de première année</h3>
-            <div class="grid-2">
-                <!-- Stage 1re année - Gestion des droits et Google Agenda -->
-                <article class="card project-card type-stage">
-                    <div class="project-header">
-                        <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
-                        <h4>Gestion des droits et Google Agenda (AP_STAGE_S.1)</h4>
-                    </div>
-                    <p>Administration et gestion des droits d'accès des utilisateurs sur Google Drive et Google Agenda au sein de l'environnement collaboratif de l'entreprise.</p>
-                    <div class="competences-e4">
-                        <span>Gestion des droits Google Drive</span>
-                        <span>Google Agenda</span>
-                        <span>Administration Google Workspace</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap-stage1-gestion_droits-google_agenda/Fiche_RP_Stage1_Gestion_Droits_Google_Agenda.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <!-- Stage 1re année - Veille + Développement personnel -->
-                <article class="card project-card type-stage">
-                    <div class="project-header">
-                        <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
-                        <h4>Veille + Développement personnel (AP_STAGE_S.2)</h4>
-                    </div>
-                    <p>Mise en place d'une veille technologique sur les pare-feux en entreprise via Google Alerts et LinkedIn. Développement personnel : mise à jour de mon portfolio (anciennement sous Google Sites), mise à jour de mon profil LinkedIn et passage de certifications (Cisco Networking Basics, Microsoft AI Skills Fest 2026).</p>
-                    <div class="competences-e4">
-                        <span>Veille pare-feux (Google Alerts, LinkedIn)</span>
-                        <span>Portfolio & LinkedIn</span>
-                        <span>Certifications (Cisco, Microsoft)</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap-stage1-veille_developpement_personnel/Fiche_RP_Stage1_Veille_Dev_Perso.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                        <a href="#veille" class="project-link">Voir ma veille →</a>
-                    </div>
-                </article>
-            </div>
-
-            <!-- PARTIE 3 : EN MILIEU PROFESSIONNEL (2E ANNÉE) -->
-            <h3 class="category-title">3. Réalisations en milieu professionnel en cours de seconde année</h3>
-            <div class="grid-2">
-                <article class="card project-card type-stage">
-                    <div class="project-header">
-                        <span class="project-tag stage">Stage 2ᵉ année — Janvier 2027 à Mars 2027 (Groupe Cassous, Mérignac) • À venir</span>
-                        <h4>Ticketing</h4>
-                    </div>
-                    <p>Mission prévue dans le cadre de mon stage de deuxième année (non encore réalisée à ce jour) : prise en charge, suivi et résolution des tickets d'incidents et de demandes utilisateurs.</p>
-                    <div class="competences-e4">
-                        <span>Ticketing</span>
-                        <span>À venir (Janvier – Mars 2027)</span>
-                    </div>
-                </article>
-            </div>
-
-            <!-- PARTIE 4 : RÉALISATIONS PERSONNELLES -->
-            <h3 class="category-title">4. Réalisations personnelles</h3>
-            <div class="grid-2">
-                <article class="card project-card type-perso">
-                    <div class="project-header">
-                        <span class="project-tag perso">Homelab & Auto-hébergement</span>
-                        <h4>Administration & sécurisation d'un serveur NAS Synology</h4>
-                    </div>
-                    <p>Mise en œuvre d'une solution de sauvegarde centralisée de données personnelles : configuration du stockage redondant RAID, durcissement du pare-feu DSM, gestion fine des droits utilisateurs et sécurisation des accès distants.</p>
-                    <div class="competences-e4">
-                        <span>Sauvegardes & RAID</span>
-                        <span>Durcissement pare-feu DSM</span>
-                        <span>Gestion des accès</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://quickconnect.to/waizend" target="_blank" rel="noopener noreferrer" class="project-link">Accéder au NAS (QuickConnect) →</a>
-                        <!-- Décommenter une fois Fiche_RP_Homelab_NAS.pdf créée :
-                        <a href="realisations/homelab-nas/Fiche_RP_Homelab_NAS.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                        -->
-                    </div>
-                </article>
-
-                <article class="card project-card type-perso">
-                    <div class="project-header">
-                        <span class="project-tag perso">Développement Web & Déploiement</span>
-                        <h4>Site vitrine BTS SIO SISR (Lycée Gustave Eiffel) & Portfolio</h4>
-                    </div>
-                    <p>Conception en HTML5/CSS3 responsive de la page de présentation de la section BTS SIO SISR du Lycée Gustave Eiffel (référencement SEO, respect de la charte graphique et mentions légales) et hébergement via GitHub Pages.</p>
-                    <div class="competences-e4">
-                        <span>Présence en ligne</span>
-                        <span>Identité professionnelle</span>
-                        <span>Déploiement GitHub Pages</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="bts-sio.html" class="project-link">Visiter le site BTS SIO Eiffel →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card type-perso">
-                    <div class="project-header">
-                        <span class="project-tag perso">Veille & Auto-formation</span>
-                        <h4>Veille technologique via agrégateur de flux RSS</h4>
-                    </div>
-                    <p>Suivi quotidien de l'actualité systèmes, réseaux et cybersécurité à l'aide d'une application de lecture de flux RSS sur iOS centralisant notamment IT-Connect, le CERT-FR et All CISA Advisories.</p>
-                    <div class="competences-e4">
-                        <span>Flux RSS (iOS)</span>
-                        <span>IT-Connect & CERT-FR</span>
-                        <span>All CISA Advisories</span>
-                    </div>
-                    <div class="project-links">
-                        <!-- Décommenter une fois Fiche_RP_Veille_RSS.pdf créée :
-                        <a href="realisations/veille_rss/Fiche_RP_Veille_RSS.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                        -->
-                        <a href="#veille" class="project-link">Sources RSS →</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- Section 04 : Veille Technologique -->
-        <section id="veille" class="section">
-            <div class="section-header">
-                <span class="section-index">04</span>
-                <h2>Veille Technologique</h2>
-            </div>
-            <div class="card veille-card">
-                <h3>Outil et flux suivis</h3>
-                <p>
-                    Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
-                </p>
-                <ul class="veille-sources">
-                    <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
-                    <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
-                    <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Section 05 : Documents E4 -->
-        <section id="documents" class="section">
-            <div class="section-header">
-                <span class="section-index">05</span>
-                <h2>Documents Officiels Épreuve E4</h2>
-            </div>
-            <div class="card docs-box">
-                <p>Accès direct à mon Curriculum Vitae et à mon tableau de synthèse officiel (déposés dans le dossier <code>docs/</code> du dépôt) :</p>
-                <div class="docs-actions">
-                    <a href="docs/CV_Romeo-Dive.pdf" target="_blank" class="btn btn-primary">Télécharger mon CV (PDF)</a>
-                    <a href="docs/Tableau_Synthese_E4.pdf" target="_blank" class="btn btn-secondary">Télécharger le Tableau de synthèse E4 (PDF)</a>
                 </div>
-            </div>
-        </section>
+            </section>
+        </main>
+    </div>
 
-    </main>
+    <!-- =====================================================================
+         PAGE 4 : RÉALISATIONS PROFESSIONNELLES (ÉPREUVE E4)
+         ===================================================================== -->
+    <div id="page-realisations" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <span class="section-index">03</span>
+                    <h2>Réalisations Professionnelles (Épreuve E4)</h2>
+                </div>
+                <p class="section-intro">Présentation structurée des situations professionnelles réalisées en formation, en milieu professionnel et dans le cadre de mes projets personnels.</p>
+
+                <!-- PARTIE 1 : EN COURS DE FORMATION -->
+                <h3 class="category-title">1. Réalisations en cours de formation (Ateliers de Professionnalisation)</h3>
+                <div class="grid-2">
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                            <h4>AP 2.1 — Projet Strife</h4>
+                        </div>
+                        <p>Modernisation de l'infrastructure réseau de la Maison des Ligues de Lorraine (segmentation en sous-réseaux distincts et DMZ) et déploiement sous Debian 12 des services essentiels : résolution de noms DNS (Bind9), cloud privé sécurisé (Nextcloud), gestion de tickets/helpdesk (GLPI) et DHCP (routeur Ubiquiti), avec interconnexion routée et administration SSH.</p>
+                        <div class="competences-e4">
+                            <span>Segmentation & DMZ</span>
+                            <span>Nextcloud & GLPI</span>
+                            <span>DNS (Bind9) & DHCP</span>
+                            <span>Debian 12</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap2-1-strife/Fiche_RP_AP2-1_Strife.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte CND / M2L</span>
+                            <h4>AP 2.2 — Aux Claviers Citoyens</h4>
+                        </div>
+                        <p>En tant que chef d'équipe, conception de l'architecture réseau virtualisée et déploiement d'un serveur d'application Linux (pile LAMP : Apache2, PHP 8.2, MariaDB, PhpMyAdmin) destiné à héberger une application de tournoi e-sport et de gestion des scores, accompagné du déploiement logiciel sur les postes clients.</p>
+                        <div class="competences-e4">
+                            <span>Pile LAMP (Apache2, PHP 8.2, MariaDB)</span>
+                            <span>Chef d'équipe</span>
+                            <span>Hébergement applicatif</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap2-2-aux-claviers-citoyens/Fiche_RP_AP2-2_Aux_Claviers_Citoyens.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                            <h4>AP 2.3 — Projet FlexOffice</h4>
+                        </div>
+                        <p>Mise en œuvre d'une solution de portabilité des dossiers utilisateurs sur postes Windows 10 en environnement Flex Office : déploiement d'un serveur FTP Linux Debian 12 (vsFTPd) et développement de scripts automatisés (PowerShell et Bash/Crontab) pour la sauvegarde/restauration de session, le nettoyage des profils inactifs et l'archivage hebdomadaire.</p>
+                        <div class="competences-e4">
+                            <span>Serveur FTP (vsFTPd)</span>
+                            <span>Scripts PowerShell & Bash</span>
+                            <span>Sauvegarde & Archivage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap2-3-flexoffice/Fiche_RP_AP2-3_FlexOffice.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                            <h4>AP 2.4 — Projet Assiz</h4>
+                        </div>
+                        <p>En tant que chef d'équipe, prototypage d'une solution informatique nomade (infrastructure, SSID, isolation et DHCP) avec mise en place et validation du routage inter-réseaux et du Source NAT (SNAT) entre deux sous-réseaux, appuyés par un plan de tests d'intégration et une fiche recette.</p>
+                        <div class="competences-e4">
+                            <span>Routage & Source NAT</span>
+                            <span>Infrastructure nomade</span>
+                            <span>Chef d'équipe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap2-4-assiz/Fiche_RP_AP2-4_Assiz.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                            <h4>AP 3.1 — Projet GPOPU</h4>
+                        </div>
+                        <p>Migration du contrôleur de domaine de GSB vers Windows Server 2025, structuration de l'annuaire Active Directory (OU) et déploiement de stratégies de groupe (GPO) optimisées par service (incluant le Wi-Fi WPA3), avec automatisation PowerShell (import CSV) et services centralisés DHCP, DNS primaire/secondaire et NTP via passerelles pfSense.</p>
+                        <div class="competences-e4">
+                            <span>Windows Server 2025 & AD</span>
+                            <span>Stratégies de groupe (GPO)</span>
+                            <span>Scripts PowerShell</span>
+                            <span>DNS / DHCP / pfSense</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap3-1-gpopu/Fiche_RP_AP3-1_GPOPU.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                            <h4>AP 3.2 — Projet Navajo</h4>
+                        </div>
+                        <p>Maquettage d'une infrastructure cloisonnée par VLAN (switch L3 HP et passerelle pfSense) exposant un service Web extranet sécurisé en HTTPS via reverse-proxy HAProxy aux visiteurs médicaux et développeurs. Déploiement d'une PKI privée (certificats X.509), d'un serveur DNS (Bind9) et DHCP dynamique (Kea-DHCP) sous Debian 12, ainsi que d'une authentification LDAPS (OpenLDAP).</p>
+                        <div class="competences-e4">
+                            <span>VLAN & Reverse-proxy HAProxy</span>
+                            <span>PKI privée & HTTPS</span>
+                            <span>Bind9 & Kea-DHCP</span>
+                            <span>LDAPS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap3-2-navajo/Fiche_RP_AP3-2_Navajo.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-ap">
+                        <div class="project-header">
+                            <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                            <h4>AP 4.1 — Projet DMZ</h4>
+                        </div>
+                        <p>Internalisation et sécurisation de l'application GLPI en architecture trois-tiers au sein d'une DMZ hiérarchisée (DMZ publique Web Apache2/PHP et DMZ privée bases de données MariaDB/MySQL) protégée par deux passerelles pare-feux pfSense, avec PKI interne, accès distants OpenVPN authentifiés par certificats clients et haute disponibilité.</p>
+                        <div class="competences-e4">
+                            <span>DMZ hiérarchisée (3-tiers)</span>
+                            <span>Pare-feux pfSense & OpenVPN</span>
+                            <span>GLPI Haute Disponibilité</span>
+                            <span>PKI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap4-1-dmz/Fiche_RP_AP4-1_DMZ.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PARTIE 2 : EN MILIEU PROFESSIONNEL (1RE ANNÉE) -->
+                <h3 class="category-title">2. Réalisations en milieu professionnel en cours de première année</h3>
+                <div class="grid-2">
+                    <article class="card project-card type-stage">
+                        <div class="project-header">
+                            <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
+                            <h4>Gestion des droits et Google Agenda (AP_STAGE_S.1)</h4>
+                        </div>
+                        <p>Administration et gestion des droits d'accès des utilisateurs sur Google Drive et Google Agenda au sein de l'environnement collaboratif de l'entreprise.</p>
+                        <div class="competences-e4">
+                            <span>Gestion des droits Google Drive</span>
+                            <span>Google Agenda</span>
+                            <span>Administration Google Workspace</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap-stage1-gestion_droits-google_agenda/Fiche_RP_Stage1_Gestion_Droits_Google_Agenda.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-stage">
+                        <div class="project-header">
+                            <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
+                            <h4>Veille + Développement personnel (AP_STAGE_S.2)</h4>
+                        </div>
+                        <p>Mise en place d'une veille technologique sur les pare-feux en entreprise via Google Alerts et LinkedIn. Développement personnel : mise à jour de mon portfolio (anciennement sous Google Sites), mise à jour de mon profil LinkedIn et passage de certifications (Cisco Networking Basics, Microsoft AI Skills Fest 2026).</p>
+                        <div class="competences-e4">
+                            <span>Veille pare-feux (Google Alerts, LinkedIn)</span>
+                            <span>Portfolio & LinkedIn</span>
+                            <span>Certifications (Cisco, Microsoft)</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="realisations/ap-stage1-veille_developpement_personnel/Fiche_RP_Stage1_Veille_Dev_Perso.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="#veille" data-page="veille" class="project-link">Voir ma veille →</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PARTIE 3 : EN MILIEU PROFESSIONNEL (2E ANNÉE) -->
+                <h3 class="category-title">3. Réalisations en milieu professionnel en cours de seconde année</h3>
+                <div class="grid-2">
+                    <article class="card project-card type-stage">
+                        <div class="project-header">
+                            <span class="project-tag stage">Stage 2ᵉ année — Janvier 2027 à Mars 2027 (Groupe Cassous, Mérignac) • À venir</span>
+                            <h4>Ticketing</h4>
+                        </div>
+                        <p>Mission prévue dans le cadre de mon stage de deuxième année (non encore réalisée à ce jour) : prise en charge, suivi et résolution des tickets d'incidents et de demandes utilisateurs.</p>
+                        <div class="competences-e4">
+                            <span>Ticketing</span>
+                            <span>À venir (Janvier – Mars 2027)</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PARTIE 4 : RÉALISATIONS PERSONNELLES -->
+                <h3 class="category-title">4. Réalisations personnelles</h3>
+                <div class="grid-2">
+                    <article class="card project-card type-perso">
+                        <div class="project-header">
+                            <span class="project-tag perso">Homelab & Auto-hébergement</span>
+                            <h4>Administration & sécurisation d'un serveur NAS Synology</h4>
+                        </div>
+                        <p>Mise en œuvre d'une solution de sauvegarde centralisée de données personnelles : configuration du stockage redondant RAID, durcissement du pare-feu DSM, gestion fine des droits utilisateurs et sécurisation des accès distants.</p>
+                        <div class="competences-e4">
+                            <span>Sauvegardes & RAID</span>
+                            <span>Durcissement pare-feu DSM</span>
+                            <span>Gestion des accès</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://quickconnect.to/waizend" target="_blank" rel="noopener noreferrer" class="project-link">Accéder au NAS (QuickConnect) →</a>
+                            <!-- Décommenter une fois Fiche_RP_Homelab_NAS.pdf créée :
+                            <a href="realisations/homelab-nas/Fiche_RP_Homelab_NAS.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            -->
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-perso">
+                        <div class="project-header">
+                            <span class="project-tag perso">Développement Web & Déploiement</span>
+                            <h4>Site vitrine BTS SIO SISR (Lycée Gustave Eiffel) & Portfolio</h4>
+                        </div>
+                        <p>Conception en HTML5/CSS3 responsive de la page de présentation de la section BTS SIO SISR du Lycée Gustave Eiffel (référencement SEO, respect de la charte graphique et mentions légales) et hébergement via GitHub Pages.</p>
+                        <div class="competences-e4">
+                            <span>Présence en ligne</span>
+                            <span>Identité professionnelle</span>
+                            <span>Déploiement GitHub Pages</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="bts-sio.html" class="project-link">Visiter le site BTS SIO Eiffel →</a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card type-perso">
+                        <div class="project-header">
+                            <span class="project-tag perso">Veille & Auto-formation</span>
+                            <h4>Veille technologique via agrégateur de flux RSS</h4>
+                        </div>
+                        <p>Suivi quotidien de l'actualité systèmes, réseaux et cybersécurité à l'aide d'une application de lecture de flux RSS sur iOS centralisant notamment IT-Connect, le CERT-FR et All CISA Advisories.</p>
+                        <div class="competences-e4">
+                            <span>Flux RSS (iOS)</span>
+                            <span>IT-Connect & CERT-FR</span>
+                            <span>All CISA Advisories</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- Décommenter une fois Fiche_RP_Veille_RSS.pdf créée :
+                            <a href="realisations/veille_rss/Fiche_RP_Veille_RSS.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            -->
+                            <a href="#veille" data-page="veille" class="project-link">Sources RSS →</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 5 : VEILLE TECHNOLOGIQUE
+         ===================================================================== -->
+    <div id="page-veille" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <span class="section-index">04</span>
+                    <h2>Veille Technologique</h2>
+                </div>
+                <div class="card veille-card">
+                    <h3>Outil et flux suivis</h3>
+                    <p>
+                        Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
+                    </p>
+                    <ul class="veille-sources">
+                        <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
+                        <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
+                        <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 6 : DOCUMENTS OFFICIELS ÉPREUVE E4
+         ===================================================================== -->
+    <div id="page-documents" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <span class="section-index">05</span>
+                    <h2>Documents Officiels Épreuve E4</h2>
+                </div>
+                <div class="card docs-box">
+                    <p>Accès direct à mon Curriculum Vitae et à mon tableau de synthèse officiel (déposés dans le dossier <code>docs/</code> du dépôt) :</p>
+                    <div class="docs-actions">
+                        <a href="docs/CV_Romeo-Dive.pdf" target="_blank" class="btn btn-primary">Télécharger mon CV (PDF)</a>
+                        <a href="docs/Tableau_Synthese_E4.pdf" target="_blank" class="btn btn-secondary">Télécharger le Tableau de synthèse E4 (PDF)</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
 
     <!-- Pied de page & Mentions légales -->
     <footer class="footer">
@@ -473,6 +582,63 @@
             </p>
         </div>
     </footer>
+
+    <!-- Script de navigation par vues (sans rechargement ni nouvel onglet) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const pageViews = document.querySelectorAll('.page-view');
+            const navLinks = document.querySelectorAll('.nav-links a[data-page]');
+            const pageTriggers = document.querySelectorAll('[data-page]');
+
+            function showPage(pageId, updateHash = true) {
+                const targetView = document.getElementById('page-' + pageId);
+                if (!targetView) return;
+
+                pageViews.forEach(view => view.classList.remove('is-active'));
+                targetView.classList.add('is-active');
+
+                navLinks.forEach(link => {
+                    const isCurrent = link.getAttribute('data-page') === pageId;
+                    link.classList.toggle('is-active', isCurrent);
+                    if (isCurrent) {
+                        link.setAttribute('aria-current', 'page');
+                    } else {
+                        link.removeAttribute('aria-current');
+                    }
+                });
+
+                if (updateHash) {
+                    history.replaceState(null, '', '#' + pageId);
+                }
+
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            }
+
+            pageTriggers.forEach(trigger => {
+                trigger.addEventListener('click', (event) => {
+                    const pageId = trigger.getAttribute('data-page');
+                    if (pageId) {
+                        event.preventDefault();
+                        showPage(pageId, true);
+                    }
+                });
+            });
+
+            const initialHash = window.location.hash.replace('#', '');
+            if (initialHash && document.getElementById('page-' + initialHash)) {
+                showPage(initialHash, false);
+            } else {
+                showPage('accueil', false);
+            }
+
+            window.addEventListener('hashchange', () => {
+                const hashPage = window.location.hash.replace('#', '') || 'accueil';
+                if (document.getElementById('page-' + hashPage)) {
+                    showPage(hashPage, false);
+                }
+            });
+        });
+    </script>
 
 </body>
 </html>
