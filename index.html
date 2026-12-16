@@ -79,28 +79,28 @@
                 <div class="card">
                     <h3>Systèmes, Virtualisation & Conteneurs</h3>
                     <ul class="tag-list">
-                        <li>Windows Server & postes clients Windows</li>
-                        <li>Linux (Debian, Ubuntu)</li>
+                        <li>Windows Server (2025) & postes clients Windows</li>
+                        <li>Linux (Debian 12, Ubuntu, Kali)</li>
                         <li>Virtualisation : Proxmox, VirtualBox</li>
-                        <li>Conteneurisation : Docker</li>
+                        <li>Scripting & Conteneurisation : PowerShell, Bash, Docker</li>
                     </ul>
                 </div>
                 <div class="card">
                     <h3>Annuaires, Droits & Réseaux</h3>
                     <ul class="tag-list">
-                        <li>Samba / Windows Active Directory, GPO, LDAP</li>
-                        <li>Administration Google Workspace / Google Drive</li>
-                        <li>Modèle OSI, TCP/IP, VLAN, routage</li>
-                        <li>Services : DNS, DHCP, NTP, SSH, SFTP, HTTP/HTTPS, Nginx, HAProxy, RDP</li>
+                        <li>Windows / Samba Active Directory, OU, GPO, LDAPS</li>
+                        <li>Administration Google Workspace (Drive, Agenda)</li>
+                        <li>Modèle OSI, TCP/IP, VLAN, routage, SNAT/DNAT</li>
+                        <li>Services : DNS (Bind9), DHCP (Kea), NTP, SSH, SFTP, vsFTPd, LAMP, HAProxy</li>
                     </ul>
                 </div>
                 <div class="card">
                     <h3>Sécurité, Haute Disponibilité & ITIL</h3>
                     <ul class="tag-list">
-                        <li>Pare-feux pfSense / OPNsense (SNAT/DNAT)</li>
-                        <li>Clusters haute disponibilité Corosync / Pacemaker</li>
-                        <li>Analyse réseau : Wireshark, Nmap</li>
-                        <li>Bonnes pratiques ITIL, suivi agile, support N1/N2, veille RSS</li>
+                        <li>Pare-feux pfSense / OPNsense, DMZ hiérarchisée</li>
+                        <li>VPN (OpenVPN) & PKI privée (certificats X.509)</li>
+                        <li>Haute disponibilité (Corosync / Pacemaker) & analyse réseau (Wireshark, Nmap)</li>
+                        <li>Gestion de projet agile (Trello), support N1/N2, veille RSS</li>
                     </ul>
                 </div>
             </div>
@@ -135,14 +135,15 @@
             <div class="grid-2">
                 <article class="card project-card">
                     <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>AP 2.1 — Infrastructure Strife</h4>
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                        <h4>AP 2.1 — Projet Strife</h4>
                     </div>
-                    <p>Conception et déploiement d'une infrastructure réseau et applicative sécurisée avec mise en place des sauvegardes et vérification de la continuité de service.</p>
+                    <p>Modernisation de l'infrastructure réseau de la Maison des Ligues de Lorraine (segmentation en sous-réseaux distincts et DMZ) et déploiement sous Debian 12 des services essentiels : résolution de noms DNS (Bind9), cloud privé sécurisé (Nextcloud), gestion de tickets/helpdesk (GLPI) et DHCP (routeur Ubiquiti), avec interconnexion routée et administration SSH.</p>
                     <div class="competences-e4">
-                        <span>Gérer les sauvegardes</span>
-                        <span>Mode projet</span>
-                        <span>Déployer un service</span>
+                        <span>Segmentation & DMZ</span>
+                        <span>Nextcloud & GLPI</span>
+                        <span>DNS (Bind9) & DHCP</span>
+                        <span>Debian 12</span>
                     </div>
                     <div class="project-links">
                         <a href="realisations/ap2-1-strife/Fiche_RP_AP2-1_Strife.pdf" target="_blank" class="project-link">Fiche RP →</a>
@@ -151,14 +152,14 @@
 
                 <article class="card project-card">
                     <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte CND / M2L</span>
                         <h4>AP 2.2 — Aux Claviers Citoyens</h4>
                     </div>
-                    <p>Mise en place et contrôle des niveaux d'habilitation associés aux services, planification en mode projet, tests d'intégration et mise en production.</p>
+                    <p>En tant que chef d'équipe, conception de l'architecture réseau virtualisée et déploiement d'un serveur d'application Linux (pile LAMP : Apache2, PHP 8.2, MariaDB, PhpMyAdmin) destiné à héberger une application de tournoi e-sport et de gestion des scores, accompagné du déploiement logiciel sur les postes clients.</p>
                     <div class="competences-e4">
-                        <span>Niveaux d'habilitation</span>
-                        <span>Mode projet</span>
-                        <span>Tests & Déploiement</span>
+                        <span>Pile LAMP (Apache2, PHP 8.2, MariaDB)</span>
+                        <span>Chef d'équipe</span>
+                        <span>Hébergement applicatif</span>
                     </div>
                     <div class="project-links">
                         <a href="realisations/ap2-2-aux-claviers-citoyens/Fiche_RP_AP2-2_Aux_Claviers_Citoyens.pdf" target="_blank" class="project-link">Fiche RP →</a>
@@ -167,13 +168,14 @@
 
                 <article class="card project-card">
                     <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>AP 2.3 — FlexOffice</h4>
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                        <h4>AP 2.3 — Projet FlexOffice</h4>
                     </div>
-                    <p>Déploiement d'une architecture adaptée au travail hybride, administration des stratégies de sauvegarde et suivi des indicateurs d'avancement du projet.</p>
+                    <p>Mise en œuvre d'une solution de portabilité des dossiers utilisateurs sur postes Windows 10 en environnement Flex Office : déploiement d'un serveur FTP Linux Debian 12 (vsFTPd) et développement de scripts automatisés (PowerShell et Bash/Crontab) pour la sauvegarde/restauration de session, le nettoyage des profils inactifs et l'archivage hebdomadaire.</p>
                     <div class="competences-e4">
-                        <span>Gérer les sauvegardes</span>
-                        <span>Suivi de projet</span>
+                        <span>Serveur FTP (vsFTPd)</span>
+                        <span>Scripts PowerShell & Bash</span>
+                        <span>Sauvegarde & Archivage</span>
                     </div>
                     <div class="project-links">
                         <a href="realisations/ap2-3-flexoffice/Fiche_RP_AP2-3_FlexOffice.pdf" target="_blank" class="project-link">Fiche RP →</a>
@@ -182,13 +184,14 @@
 
                 <article class="card project-card">
                     <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>AP 2.4 — Assiz</h4>
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                        <h4>AP 2.4 — Projet Assiz</h4>
                     </div>
-                    <p>Conduite complète d'un projet d'infrastructure : analyse des besoins, planification des activités, tests d'acceptation et accompagnement des utilisateurs.</p>
+                    <p>En tant que chef d'équipe, prototypage d'une solution informatique nomade (infrastructure, SSID, isolation et DHCP) avec mise en place et validation du routage inter-réseaux et du Source NAT (SNAT) entre deux sous-réseaux, appuyés par un plan de tests d'intégration et une fiche recette.</p>
                     <div class="competences-e4">
-                        <span>Travailler en mode projet</span>
-                        <span>Accompagnement utilisateurs</span>
+                        <span>Routage & Source NAT</span>
+                        <span>Infrastructure nomade</span>
+                        <span>Chef d'équipe</span>
                     </div>
                     <div class="project-links">
                         <a href="realisations/ap2-4-assiz/Fiche_RP_AP2-4_Assiz.pdf" target="_blank" class="project-link">Fiche RP →</a>
@@ -197,49 +200,52 @@
 
                 <article class="card project-card">
                     <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>DMZ — Segmentation & Filtrage Réseau</h4>
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                        <h4>AP 3.1 — Projet GPOPU</h4>
                     </div>
-                    <p>Mise en place d'une architecture réseau segmentée intégrant une zone démilitarisée (DMZ) : configuration du filtrage pare-feu inter-zones (LAN / DMZ / WAN), règles NAT et exposition sécurisée des services.</p>
+                    <p>Migration du contrôleur de domaine de GSB vers Windows Server 2025, structuration de l'annuaire Active Directory (OU) et déploiement de stratégies de groupe (GPO) optimisées par service (incluant le Wi-Fi WPA3), avec automatisation PowerShell (import CSV) et services centralisés DHCP, DNS primaire/secondaire et NTP via passerelles pfSense.</p>
                     <div class="competences-e4">
-                        <span>Pare-feu & Filtrage</span>
-                        <span>Architecture DMZ</span>
-                        <span>Sécurisation réseau</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap-dmz/Fiche_RP_DMZ.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>Navajo — Déploiement d'Infrastructure</h4>
-                    </div>
-                    <p>Installation, configuration et administration d'une infrastructure systèmes et réseaux en environnement projet, avec réalisation des tests de validation et rédaction de la documentation technique.</p>
-                    <div class="competences-e4">
-                        <span>Déploiement de services</span>
-                        <span>Tests & Validation</span>
-                        <span>Documentation</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="realisations/ap-navajo/Fiche_RP_Navajo.pdf" target="_blank" class="project-link">Fiche RP →</a>
-                    </div>
-                </article>
-
-                <article class="card project-card">
-                    <div class="project-header">
-                        <span class="project-tag">Atelier de Professionnalisation</span>
-                        <h4>GPOPU — Gestion Active Directory, OU & GPO</h4>
-                    </div>
-                    <p>Administration d'un domaine Active Directory sous Windows Server : structuration des Unités d'Organisation (OU) et déploiement de stratégies de groupe (GPO) pour automatiser la configuration et le durcissement des postes.</p>
-                    <div class="competences-e4">
-                        <span>Active Directory</span>
-                        <span>Unités d'Organisation (OU)</span>
+                        <span>Windows Server 2025 & AD</span>
                         <span>Stratégies de groupe (GPO)</span>
+                        <span>Scripts PowerShell</span>
+                        <span>DNS / DHCP / pfSense</span>
                     </div>
                     <div class="project-links">
-                        <a href="realisations/ap-gpopu/Fiche_RP_GPOPU.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                        <a href="realisations/ap3-1-gpopu/Fiche_RP_AP3-1_GPOPU.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div class="project-header">
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
+                        <h4>AP 3.2 — Projet Navajo</h4>
+                    </div>
+                    <p>Maquettage d'une infrastructure cloisonnée par VLAN (switch L3 HP et passerelle pfSense) exposant un service Web extranet sécurisé en HTTPS via reverse-proxy HAProxy aux visiteurs médicaux et développeurs. Déploiement d'une PKI privée (certificats X.509), d'un serveur DNS (Bind9) et DHCP dynamique (Kea-DHCP) sous Debian 12, ainsi que d'une authentification LDAPS (OpenLDAP).</p>
+                    <div class="competences-e4">
+                        <span>VLAN & Reverse-proxy HAProxy</span>
+                        <span>PKI privée & HTTPS</span>
+                        <span>Bind9 & Kea-DHCP</span>
+                        <span>LDAPS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="realisations/ap3-2-navajo/Fiche_RP_AP3-2_Navajo.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div class="project-header">
+                        <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
+                        <h4>AP 4.1 — Projet DMZ</h4>
+                    </div>
+                    <p>Internalisation et sécurisation de l'application GLPI en architecture trois-tiers au sein d'une DMZ hiérarchisée (DMZ publique Web Apache2/PHP et DMZ privée bases de données MariaDB/MySQL) protégée par deux passerelles pare-feux pfSense, avec PKI interne, accès distants OpenVPN authentifiés par certificats clients et haute disponibilité.</p>
+                    <div class="competences-e4">
+                        <span>DMZ hiérarchisée (3-tiers)</span>
+                        <span>Pare-feux pfSense & OpenVPN</span>
+                        <span>GLPI Haute Disponibilité</span>
+                        <span>PKI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="realisations/ap4-1-dmz/Fiche_RP_AP4-1_DMZ.pdf" target="_blank" class="project-link">Fiche RP →</a>
                     </div>
                 </article>
             </div>
