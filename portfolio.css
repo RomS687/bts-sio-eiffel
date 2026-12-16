@@ -1,19 +1,21 @@
 /* ==========================================================================
-   DIRECTION ARTISTIQUE : TERRE ROUGE & LAGON PROFOND (NOUVELLE-CALÉDONIE)
-   Palette : Sable corallien, Basalte, Latérite (Terre rouge), Bleu de passe, Niaouli
+   DIRECTION ARTISTIQUE : LAGON ABYSSAL & BASALTE (NOUVELLE-CALÉDONIE)
+   Palette : Basalte nocturne, Roche volcanique, Sable corallien, Turquoise lagon, Terre rouge
    ========================================================================== */
 
 :root {
-    --bg-sand: #F4EFE6;          /* Sable corallien / papier minéral */
-    --bg-card: #FAF7F2;          /* Calcaire clair */
-    --bg-recess: #EAE3D5;        /* Pierre mate / encart */
-    --ink-basalt: #171C1B;       /* Basalte volcanique */
-    --ink-muted: #46504D;        /* Texte secondaire haute lisibilité */
-    --accent-lagoon: #0B556A;    /* Bleu lagon profond */
-    --accent-lagoon-hover: #073B4B;
-    --accent-laterite: #B54926;  /* Terre rouge / latérite */
-    --accent-niaouli: #3B6351;   /* Vert forêt sèche / niaouli */
-    --border-line: #CFC7B8;      /* Filet structurel */
+    --bg-main: #0E171B;            /* Basalte nocturne / abysses du lagon */
+    --bg-surface: #152228;         /* Roche volcanique / cartes */
+    --bg-elevated: #1C2D35;        /* Relief / encarts */
+    --ink-primary: #F1ECE1;        /* Sable corallien chaud */
+    --ink-secondary: #B4C2C7;      /* Texte secondaire haute lisibilité */
+    --accent-lagoon: #2EA3B7;      /* Turquoise passe récifale */
+    --accent-lagoon-hover: #3EBCD1;
+    --accent-laterite: #D96B43;    /* Terre rouge / corail chaud */
+    --accent-niaouli: #56A87E;     /* Vert forêt sèche / niaouli */
+    --border-line: #283B44;        /* Filet structurel */
+    --border-strong: #435F6C;      /* Bordure accentuée */
+    --shadow-hard: #060B0D;        /* Ombre franche */
     --font-display: 'Space Grotesk', sans-serif;
     --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
@@ -26,8 +28,8 @@
 }
 
 body {
-    background-color: var(--bg-sand);
-    color: var(--ink-basalt);
+    background-color: var(--bg-main);
+    color: var(--ink-primary);
     font-family: var(--font-body);
     font-size: 15.5px;
     line-height: 1.65;
@@ -68,7 +70,7 @@ body {
 /* --- Typographie --- */
 h1, h2, h3, h4 {
     font-family: var(--font-display);
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
     letter-spacing: -0.02em;
     line-height: 1.2;
 }
@@ -87,7 +89,8 @@ a:hover {
 code {
     font-family: var(--font-mono);
     font-size: 0.88em;
-    background: var(--bg-recess);
+    background: var(--bg-elevated);
+    color: var(--ink-primary);
     padding: 2px 6px;
     border: 1px solid var(--border-line);
     border-radius: 2px;
@@ -97,10 +100,10 @@ code {
 .tapa-divider {
     height: 12px;
     width: 100%;
-    background-color: var(--bg-recess);
-    border-top: 1px solid var(--ink-basalt);
-    border-bottom: 1px solid var(--ink-basalt);
-    background-image: url("data:image/svg+xml,%3Csvg width='32' height='12' viewBox='0 0 32 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12 L8 2 L16 12 L24 2 L32 12' fill='none' stroke='%23B54926' stroke-width='1.2'/%3E%3Cline x1='16' y1='0' x2='16' y2='12' stroke='%23171C1B' stroke-width='0.8'/%3E%3C/svg%3E");
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-strong);
+    border-bottom: 1px solid var(--border-strong);
+    background-image: url("data:image/svg+xml,%3Csvg width='32' height='12' viewBox='0 0 32 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12 L8 2 L16 12 L24 2 L32 12' fill='none' stroke='%23D96B43' stroke-width='1.2'/%3E%3Cline x1='16' y1='0' x2='16' y2='12' stroke='%23435F6C' stroke-width='0.8'/%3E%3C/svg%3E");
     background-repeat: repeat-x;
     background-position: center;
 }
@@ -110,9 +113,9 @@ code {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(244, 239, 230, 0.96);
+    background: rgba(14, 23, 27, 0.94);
     backdrop-filter: blur(8px);
-    border-bottom: 1.5px solid var(--ink-basalt);
+    border-bottom: 1.5px solid var(--border-strong);
 }
 
 .nav-container {
@@ -133,7 +136,7 @@ code {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 1.1rem;
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
     text-decoration: none;
     white-space: nowrap;
 }
@@ -143,7 +146,7 @@ code {
     width: 12px;
     height: 12px;
     background: linear-gradient(135deg, var(--accent-laterite) 50%, var(--accent-lagoon) 50%);
-    border: 1px solid var(--ink-basalt);
+    border: 1px solid var(--ink-primary);
 }
 
 .nav-logo span {
@@ -164,14 +167,14 @@ code {
     text-decoration: none;
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--ink-basalt);
+    color: var(--ink-secondary);
     padding: 6px 2px;
     border-bottom: 2.5px solid transparent;
 }
 
 .nav-links a:hover {
-    color: var(--accent-lagoon);
-    border-bottom-color: var(--border-line);
+    color: var(--ink-primary);
+    border-bottom-color: var(--border-strong);
 }
 
 .nav-links a.is-active {
@@ -182,7 +185,7 @@ code {
 /* --- En-tête Hero (Page Accueil) --- */
 .hero {
     padding-top: 64px;
-    background: var(--bg-sand);
+    background: radial-gradient(circle at 85% 20%, rgba(46, 163, 183, 0.11), transparent 55%), var(--bg-main);
 }
 
 .hero-layout {
@@ -201,7 +204,7 @@ code {
     font-size: 0.78rem;
     font-weight: 500;
     color: var(--accent-lagoon);
-    background: var(--bg-card);
+    background: var(--bg-surface);
     border: 1px solid var(--accent-lagoon);
     padding: 5px 12px;
     border-radius: 2px;
@@ -212,12 +215,12 @@ code {
     font-size: clamp(2.2rem, 4.3vw, 3.25rem);
     font-weight: 700;
     margin-bottom: 20px;
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
 }
 
 .hero-subtitle {
     font-size: 1.08rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
     max-width: 650px;
     margin-bottom: 32px;
 }
@@ -238,16 +241,16 @@ code {
     display: flex;
     flex-direction: column;
     text-decoration: none;
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
     border-top: 3px solid var(--accent-lagoon);
     transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
 .nav-card:hover {
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
     transform: translate(-3px, -3px);
-    box-shadow: 5px 5px 0 var(--ink-basalt);
-    border-color: var(--ink-basalt);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
+    border-color: var(--accent-lagoon);
 }
 
 .nav-card h3 {
@@ -257,7 +260,7 @@ code {
 
 .nav-card p {
     font-size: 0.93rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
     margin-bottom: 18px;
 }
 
@@ -280,54 +283,46 @@ code {
     font-size: 0.94rem;
     text-decoration: none;
     border-radius: 3px;
-    border: 1.5px solid var(--ink-basalt);
+    border: 1.5px solid var(--border-strong);
     transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
 }
 
 .btn:hover {
     transform: translate(-2px, -2px);
-    box-shadow: 4px 4px 0 var(--ink-basalt);
+    box-shadow: 4px 4px 0 var(--shadow-hard);
 }
 
 .btn-primary {
     background-color: var(--accent-lagoon);
-    color: #FAF7F2;
+    border-color: var(--accent-lagoon);
+    color: #0A1317;
 }
 
 .btn-primary:hover {
     background-color: var(--accent-lagoon-hover);
-    color: #FAF7F2;
+    border-color: var(--accent-lagoon-hover);
+    color: #0A1317;
 }
 
 .btn-secondary {
-    background-color: var(--bg-card);
-    color: var(--ink-basalt);
+    background-color: var(--bg-surface);
+    color: var(--ink-primary);
 }
 
 .btn-secondary:hover {
-    background-color: var(--bg-recess);
-    color: var(--ink-basalt);
+    background-color: var(--bg-elevated);
+    color: var(--ink-primary);
 }
 
-/* --- Sections & En-têtes numérotés --- */
+/* --- Sections & En-têtes --- */
 .section {
     padding: 48px 0 16px;
 }
 
 .section-header {
-    display: flex;
-    align-items: baseline;
-    gap: 14px;
     margin-bottom: 26px;
     padding-bottom: 12px;
-    border-bottom: 1.5px solid var(--ink-basalt);
-}
-
-.section-index {
-    font-family: var(--font-mono);
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: var(--accent-laterite);
+    border-bottom: 1.5px solid var(--border-strong);
 }
 
 .section-header h2 {
@@ -335,17 +330,27 @@ code {
 }
 
 .section-intro {
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
     margin-bottom: 28px;
     max-width: 780px;
 }
 
 /* --- Cartes & Grilles --- */
 .card {
-    background-color: var(--bg-card);
+    background-color: var(--bg-surface);
     border: 1px solid var(--border-line);
     border-radius: 3px;
     padding: 26px;
+}
+
+.card-label {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.73rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--accent-laterite);
+    margin-bottom: 8px;
 }
 
 .grid-2 {
@@ -360,7 +365,7 @@ code {
     gap: 22px;
 }
 
-/* --- Section 01 : Qui suis-je ? --- */
+/* --- Section : Qui suis-je ? --- */
 .profil-grid {
     display: grid;
     grid-template-columns: 1.45fr 0.85fr;
@@ -376,6 +381,11 @@ code {
 
 .profil-story p {
     margin-bottom: 14px;
+    color: var(--ink-secondary);
+}
+
+.profil-story p strong {
+    color: var(--ink-primary);
 }
 
 .profil-story p:last-child {
@@ -397,7 +407,7 @@ code {
 
 .interest-card p {
     font-size: 0.94rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
 }
 
 .parcours-card {
@@ -412,7 +422,12 @@ code {
 
 .parcours-card p {
     font-size: 0.95rem;
+    color: var(--ink-secondary);
     margin-bottom: 12px;
+}
+
+.parcours-card p strong {
+    color: var(--ink-primary);
 }
 
 .parcours-card p:last-child {
@@ -420,17 +435,34 @@ code {
 }
 
 .distinction-note {
-    background: var(--bg-recess);
+    background: var(--bg-elevated);
     border-left: 3px solid var(--accent-laterite);
     padding: 10px 14px;
     font-size: 0.94rem;
+    color: var(--ink-primary) !important;
 }
 
 .profil-infos {
-    background: var(--bg-sand);
+    background: var(--bg-elevated);
     border: 1px solid var(--border-line);
     padding: 20px;
     align-self: start;
+}
+
+.portrait-frame {
+    margin-bottom: 18px;
+    border: 1.5px solid var(--border-strong);
+    background: var(--bg-main);
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+
+.portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
 }
 
 .infos-header {
@@ -451,10 +483,11 @@ code {
     flex-direction: column;
     gap: 11px;
     font-size: 0.92rem;
+    color: var(--ink-secondary);
 }
 
 .profil-infos li strong {
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
 }
 
 /* --- Galerie Nouvelle-Calédonie dans "Qui suis-je ?" --- */
@@ -465,22 +498,22 @@ code {
 }
 
 .nc-photo-card {
-    background: var(--bg-card);
-    border: 1.5px solid var(--ink-basalt);
+    background: var(--bg-surface);
+    border: 1.5px solid var(--border-strong);
     padding: 8px 8px 0;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .nc-photo-card:hover {
     transform: translate(-3px, -3px);
-    box-shadow: 5px 5px 0 var(--ink-basalt);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
 }
 
 .nc-photo-viewport {
     overflow: hidden;
     border: 1px solid var(--border-line);
     aspect-ratio: 4 / 3;
-    background: var(--bg-recess);
+    background: var(--bg-main);
 }
 
 .nc-photo-viewport img {
@@ -488,7 +521,7 @@ code {
     height: 100%;
     object-fit: cover;
     display: block;
-    filter: contrast(1.03) saturate(0.96);
+    filter: contrast(1.04) saturate(0.95);
 }
 
 .nc-photo-card figcaption {
@@ -496,21 +529,12 @@ code {
     font-family: var(--font-mono);
     font-size: 0.78rem;
     font-weight: 500;
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
 }
 
-/* --- Section 02 : Compétences & Certifications --- */
+/* --- Section : Compétences & Certifications --- */
 .skill-card {
-    border-top: 3px solid var(--ink-basalt);
-}
-
-.card-num {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    font-weight: 600;
-    color: var(--accent-laterite);
-    margin-bottom: 8px;
+    border-top: 3px solid var(--accent-lagoon);
 }
 
 .skill-card h3 {
@@ -524,7 +548,7 @@ code {
     flex-direction: column;
     gap: 9px;
     font-size: 0.92rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
 }
 
 .tag-list li {
@@ -542,7 +566,7 @@ code {
 
 .certif-box {
     margin-top: 22px;
-    background: var(--bg-recess);
+    background: var(--bg-elevated);
     border-left: 4px solid var(--accent-lagoon);
 }
 
@@ -560,16 +584,16 @@ code {
 
 .certif-detail {
     font-size: 0.9rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
 }
 
-/* --- Section 03 : Réalisations E4 --- */
+/* --- Section : Réalisations E4 --- */
 .category-title {
     font-size: 1.18rem;
     margin: 28px 0 18px;
     padding-left: 12px;
     border-left: 4px solid var(--accent-laterite);
-    color: var(--ink-basalt);
+    color: var(--ink-primary);
 }
 
 .project-card {
@@ -581,8 +605,8 @@ code {
 
 .project-card:hover {
     transform: translate(-3px, -3px);
-    box-shadow: 5px 5px 0 var(--ink-basalt);
-    border-color: var(--ink-basalt);
+    box-shadow: 5px 5px 0 var(--shadow-hard);
+    border-color: var(--border-strong);
 }
 
 .project-card.type-ap {
@@ -607,8 +631,8 @@ code {
     font-size: 0.74rem;
     font-weight: 500;
     color: var(--accent-lagoon);
-    background: rgba(11, 85, 106, 0.08);
-    border: 1px solid rgba(11, 85, 106, 0.28);
+    background: rgba(46, 163, 183, 0.12);
+    border: 1px solid rgba(46, 163, 183, 0.35);
     padding: 3px 8px;
     border-radius: 2px;
     margin-bottom: 10px;
@@ -616,14 +640,14 @@ code {
 
 .project-tag.stage {
     color: var(--accent-niaouli);
-    background: rgba(59, 99, 81, 0.09);
-    border-color: rgba(59, 99, 81, 0.3);
+    background: rgba(86, 168, 126, 0.12);
+    border-color: rgba(86, 168, 126, 0.35);
 }
 
 .project-tag.perso {
     color: var(--accent-laterite);
-    background: rgba(181, 73, 38, 0.09);
-    border-color: rgba(181, 73, 38, 0.3);
+    background: rgba(217, 107, 67, 0.12);
+    border-color: rgba(217, 107, 67, 0.35);
 }
 
 .project-card h4 {
@@ -633,7 +657,7 @@ code {
 
 .project-card p {
     font-size: 0.93rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
     margin-bottom: 18px;
 }
 
@@ -647,8 +671,8 @@ code {
 .competences-e4 span {
     font-family: var(--font-mono);
     font-size: 0.75rem;
-    color: var(--ink-basalt);
-    background: var(--bg-sand);
+    color: var(--ink-primary);
+    background: var(--bg-elevated);
     border: 1px solid var(--border-line);
     padding: 3px 8px;
     border-radius: 2px;
@@ -660,7 +684,7 @@ code {
     gap: 16px;
     margin-top: 18px;
     padding-top: 14px;
-    border-top: 1px dashed var(--border-line);
+    border-top: 1px dashed var(--border-strong);
 }
 
 .project-link {
@@ -676,7 +700,7 @@ code {
     text-decoration: underline;
 }
 
-/* --- Section 04 : Veille Technologique --- */
+/* --- Section : Veille Technologique --- */
 .veille-card {
     border-left: 4px solid var(--accent-laterite);
 }
@@ -686,12 +710,21 @@ code {
     margin-bottom: 10px;
 }
 
+.veille-card p {
+    color: var(--ink-secondary);
+}
+
+.veille-card strong {
+    color: var(--ink-primary);
+}
+
 .veille-sources {
     list-style: none;
     margin-top: 14px;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    color: var(--ink-secondary);
 }
 
 .veille-sources li {
@@ -707,10 +740,10 @@ code {
     font-weight: bold;
 }
 
-/* --- Section 05 : Documents E4 --- */
+/* --- Section : Documents --- */
 .docs-box {
-    background: var(--bg-recess);
-    border: 1.5px solid var(--ink-basalt);
+    background: var(--bg-elevated);
+    border: 1.5px solid var(--border-strong);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -720,6 +753,7 @@ code {
 
 .docs-box p {
     max-width: 560px;
+    color: var(--ink-secondary);
 }
 
 .docs-actions {
@@ -731,7 +765,7 @@ code {
 /* --- Pied de page --- */
 .footer {
     margin-top: 64px;
-    background: var(--bg-recess);
+    background: var(--bg-surface);
 }
 
 .footer-inner {
@@ -745,7 +779,7 @@ code {
 
 .legal {
     font-size: 0.84rem;
-    color: var(--ink-muted);
+    color: var(--ink-secondary);
     max-width: 880px;
 }
 
@@ -755,6 +789,10 @@ code {
     .grid-3,
     .grid-2 {
         grid-template-columns: 1fr;
+    }
+
+    .portrait-frame {
+        max-width: 280px;
     }
 }
 

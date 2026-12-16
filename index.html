@@ -13,7 +13,7 @@
 </head>
 <body>
 
-    <!-- Barre de navigation fixe (fonctionnement multi-pages type Google Sites) -->
+    <!-- Barre de navigation fixe (fonctionnement multi-pages) -->
     <nav class="navbar" aria-label="Navigation principale">
         <div class="nav-container">
             <a href="#accueil" class="nav-logo" data-page="accueil">
@@ -26,13 +26,13 @@
                 <li><a href="#competences" data-page="competences">Compétences</a></li>
                 <li><a href="#realisations" data-page="realisations">Réalisations E4</a></li>
                 <li><a href="#veille" data-page="veille">Veille</a></li>
-                <li><a href="#documents" data-page="documents">Documents E4</a></li>
+                <li><a href="#documents" data-page="documents">Documents</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- =====================================================================
-         PAGE 1 : ACCUEIL
+         PAGE : ACCUEIL
          ===================================================================== -->
     <div id="page-accueil" class="page-view is-active">
         <header class="hero">
@@ -56,24 +56,23 @@
 
         <main class="container home-overview">
             <div class="section-header">
-                <span class="section-index">00</span>
                 <h2>Accès rapide au portfolio</h2>
             </div>
             <div class="grid-3">
                 <a href="#qui-suis-je" data-page="qui-suis-je" class="card nav-card">
-                    <span class="card-num">01 // PROFIL</span>
+                    <span class="card-label">PROFIL</span>
                     <h3>Qui suis-je ?</h3>
                     <p>Mon histoire depuis la Nouvelle-Calédonie, mes passions, mon parcours scolaire et mon projet d'alternance pour 2027.</p>
                     <span class="card-cta">Ouvrir la page →</span>
                 </a>
                 <a href="#competences" data-page="competences" class="card nav-card">
-                    <span class="card-num">02 // TECHNIQUE</span>
+                    <span class="card-label">TECHNIQUE</span>
                     <h3>Compétences & Certifications</h3>
                     <p>Administration Windows Server et Linux, réseaux, sécurité (pfSense, PKI, VPN) et certifications Cisco, ANSSI et Microsoft.</p>
                     <span class="card-cta">Ouvrir la page →</span>
                 </a>
                 <a href="#realisations" data-page="realisations" class="card nav-card">
-                    <span class="card-num">03 // ÉPREUVE E4</span>
+                    <span class="card-label">ÉPREUVE E4</span>
                     <h3>Réalisations Professionnelles</h3>
                     <p>Ateliers de professionnalisation (AP 2.1 à 4.1), missions de stage chez Groupe Cassous et projets personnels (NAS, veille).</p>
                     <span class="card-cta">Ouvrir la page →</span>
@@ -83,17 +82,16 @@
     </div>
 
     <!-- =====================================================================
-         PAGE 2 : QUI SUIS-JE ?
+         PAGE : QUI SUIS-JE ?
          ===================================================================== -->
     <div id="page-qui-suis-je" class="page-view">
         <main class="container">
             <section class="section">
                 <div class="section-header">
-                    <span class="section-index">01</span>
                     <h2>Qui suis-je ?</h2>
                 </div>
 
-                <!-- Récit personnel & Fiche signalétique -->
+                <!-- Récit personnel & Portrait / Fiche signalétique -->
                 <div class="card profil-grid">
                     <div class="profil-story">
                         <h3>Pour en connaître un peu plus sur moi</h3>
@@ -109,6 +107,9 @@
                     </div>
 
                     <aside class="profil-infos">
+                        <figure class="portrait-frame">
+                            <img src="images/romeo.jpg" alt="Photo de Roméo Dive" loading="lazy">
+                        </figure>
                         <div class="infos-header">En bref</div>
                         <ul>
                             <li><strong>Origine :</strong> Nouvelle-Calédonie</li>
@@ -128,25 +129,25 @@
                     <h3 class="category-title">Passions, centres d'intérêt & ouverture</h3>
                     <div class="grid-2">
                         <div class="card interest-card">
-                            <span class="card-num">PASSION 01</span>
+                            <span class="card-label">MATÉRIEL & HOMELAB</span>
                             <h4>Hardware, montage PC & Homelab</h4>
                             <p>Assembler mes propres configurations PC, optimiser le matériel et maintenir un serveur NAS personnel à domicile font partie de mes activités favorites pour expérimenter en continu hors des cours.</p>
                         </div>
 
                         <div class="card interest-card">
-                            <span class="card-num">PASSION 02</span>
+                            <span class="card-label">HORIZONS</span>
                             <h4>Voyages & découverte</h4>
                             <p>Vivre entre le Pacifique Sud et l'Europe m'a donné le goût de la découverte et de l'adaptation : de la Nouvelle-Calédonie à mon installation à Bordeaux, en passant par des escapades culturelles comme Londres.</p>
                         </div>
 
                         <div class="card interest-card">
-                            <span class="card-num">PASSION 03</span>
+                            <span class="card-label">CRÉATIVITÉ</span>
                             <h4>Musique & Photographie</h4>
                             <p>Je pratique la guitare comme espace de créativité au quotidien, et j'aime capturer les paysages naturels ou l'architecture urbaine en photographie lors de mes déplacements.</p>
                         </div>
 
                         <div class="card interest-card">
-                            <span class="card-num">PASSION 04</span>
+                            <span class="card-label">COLLECTIF</span>
                             <h4>Sport & Esprit d'équipe</h4>
                             <p>Entre l'entraînement sportif régulier et les jeux vidéo compétitifs sur PC, je cultive la régularité, le sang-froid et la communication en équipe.</p>
                         </div>
@@ -214,18 +215,17 @@
     </div>
 
     <!-- =====================================================================
-         PAGE 3 : COMPÉTENCES & CERTIFICATIONS
+         PAGE : COMPÉTENCES & CERTIFICATIONS
          ===================================================================== -->
     <div id="page-competences" class="page-view">
         <main class="container">
             <section class="section">
                 <div class="section-header">
-                    <span class="section-index">02</span>
                     <h2>Compétences Techniques & Certifications</h2>
                 </div>
                 <div class="grid-3">
                     <div class="card skill-card">
-                        <span class="card-num">DOMAINE A</span>
+                        <span class="card-label">SYSTÈMES & CONTENEURS</span>
                         <h3>Systèmes, Virtualisation & Conteneurs</h3>
                         <ul class="tag-list">
                             <li>Windows Server (2025) & postes clients Windows</li>
@@ -235,7 +235,7 @@
                         </ul>
                     </div>
                     <div class="card skill-card">
-                        <span class="card-num">DOMAINE B</span>
+                        <span class="card-label">INFRASTRUCTURE RÉSEAU</span>
                         <h3>Annuaires, Droits & Réseaux</h3>
                         <ul class="tag-list">
                             <li>Windows / Samba Active Directory, OU, GPO, LDAPS</li>
@@ -245,7 +245,7 @@
                         </ul>
                     </div>
                     <div class="card skill-card">
-                        <span class="card-num">DOMAINE C</span>
+                        <span class="card-label">CYBERSÉCURITÉ & MÉTHODE</span>
                         <h3>Sécurité, Haute Disponibilité & ITIL</h3>
                         <ul class="tag-list">
                             <li>Pare-feux pfSense / OPNsense, DMZ hiérarchisée</li>
@@ -279,19 +279,18 @@
     </div>
 
     <!-- =====================================================================
-         PAGE 4 : RÉALISATIONS PROFESSIONNELLES (ÉPREUVE E4)
+         PAGE : RÉALISATIONS PROFESSIONNELLES (ÉPREUVE E4)
          ===================================================================== -->
     <div id="page-realisations" class="page-view">
         <main class="container">
             <section class="section">
                 <div class="section-header">
-                    <span class="section-index">03</span>
                     <h2>Réalisations Professionnelles (Épreuve E4)</h2>
                 </div>
                 <p class="section-intro">Présentation structurée des situations professionnelles réalisées en formation, en milieu professionnel et dans le cadre de mes projets personnels.</p>
 
-                <!-- PARTIE 1 : EN COURS DE FORMATION -->
-                <h3 class="category-title">1. Réalisations en cours de formation (Ateliers de Professionnalisation)</h3>
+                <!-- EN COURS DE FORMATION -->
+                <h3 class="category-title">Réalisations en cours de formation (Ateliers de Professionnalisation)</h3>
                 <div class="grid-2">
                     <article class="card project-card type-ap">
                         <div class="project-header">
@@ -410,8 +409,8 @@
                     </article>
                 </div>
 
-                <!-- PARTIE 2 : EN MILIEU PROFESSIONNEL (1RE ANNÉE) -->
-                <h3 class="category-title">2. Réalisations en milieu professionnel en cours de première année</h3>
+                <!-- EN MILIEU PROFESSIONNEL (1RE ANNÉE) -->
+                <h3 class="category-title">Réalisations en milieu professionnel en cours de première année</h3>
                 <div class="grid-2">
                     <article class="card project-card type-stage">
                         <div class="project-header">
@@ -447,8 +446,8 @@
                     </article>
                 </div>
 
-                <!-- PARTIE 3 : EN MILIEU PROFESSIONNEL (2E ANNÉE) -->
-                <h3 class="category-title">3. Réalisations en milieu professionnel en cours de seconde année</h3>
+                <!-- EN MILIEU PROFESSIONNEL (2E ANNÉE) -->
+                <h3 class="category-title">Réalisations en milieu professionnel en cours de seconde année</h3>
                 <div class="grid-2">
                     <article class="card project-card type-stage">
                         <div class="project-header">
@@ -463,8 +462,8 @@
                     </article>
                 </div>
 
-                <!-- PARTIE 4 : RÉALISATIONS PERSONNELLES -->
-                <h3 class="category-title">4. Réalisations personnelles</h3>
+                <!-- RÉALISATIONS PERSONNELLES -->
+                <h3 class="category-title">Réalisations personnelles</h3>
                 <div class="grid-2">
                     <article class="card project-card type-perso">
                         <div class="project-header">
@@ -525,13 +524,12 @@
     </div>
 
     <!-- =====================================================================
-         PAGE 5 : VEILLE TECHNOLOGIQUE
+         PAGE : VEILLE TECHNOLOGIQUE
          ===================================================================== -->
     <div id="page-veille" class="page-view">
         <main class="container">
             <section class="section">
                 <div class="section-header">
-                    <span class="section-index">04</span>
                     <h2>Veille Technologique</h2>
                 </div>
                 <div class="card veille-card">
@@ -550,14 +548,13 @@
     </div>
 
     <!-- =====================================================================
-         PAGE 6 : DOCUMENTS OFFICIELS ÉPREUVE E4
+         PAGE : DOCUMENTS
          ===================================================================== -->
     <div id="page-documents" class="page-view">
         <main class="container">
             <section class="section">
                 <div class="section-header">
-                    <span class="section-index">05</span>
-                    <h2>Documents Officiels Épreuve E4</h2>
+                    <h2>Documents</h2>
                 </div>
                 <div class="card docs-box">
                     <p>Accès direct à mon Curriculum Vitae et à mon tableau de synthèse officiel (déposés dans le dossier <code>docs/</code> du dépôt) :</p>
