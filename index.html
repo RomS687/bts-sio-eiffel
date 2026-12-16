@@ -6,6 +6,9 @@
     <meta name="description" content="Portfolio professionnel BTS SIO option SISR de Roméo Dive - Administration systèmes, réseaux et cybersécurité.">
     <meta name="author" content="Roméo Dive">
     <title>Portfolio SISR | Roméo Dive - BTS SIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
@@ -13,7 +16,10 @@
     <!-- Barre de navigation fixe -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#accueil" class="nav-logo">Roméo Dive <span>| SISR</span></a>
+            <a href="#accueil" class="nav-logo">
+                <span class="logo-mark" aria-hidden="true"></span>
+                Roméo Dive <span>// SISR</span>
+            </a>
             <ul class="nav-links">
                 <li><a href="#profil">Profil & Parcours</a></li>
                 <li><a href="#competences">Compétences</a></li>
@@ -24,34 +30,58 @@
         </div>
     </nav>
 
-    <!-- En-tête Hero -->
+    <!-- En-tête Hero asymétrique -->
     <header id="accueil" class="hero">
-        <div class="container">
-            <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
-            <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
-            <p class="hero-subtitle">
-                Étudiant en 2ᵉ année de BTS SIO au Lycée Gustave Eiffel (Bordeaux). 
-                Je recherche une alternance pour septembre 2027 afin de poursuivre vers le métier d'architecte réseaux et cybersécurité.
-            </p>
-            <div class="hero-actions">
-                <a href="#realisations" class="btn btn-primary">Explorer mes réalisations E4</a>
-                <a href="#documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
+        <div class="container hero-layout">
+            <div class="hero-main">
+                <div class="hero-coords" aria-label="Parcours géographique">
+                    <span>22°16'S 166°30'E • MONT-DORE (NC)</span>
+                    <span class="coord-sep">➔</span>
+                    <span>44°50'N 0°34'W • BORDEAUX (33)</span>
+                </div>
+                <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
+                <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
+                <p class="hero-subtitle">
+                    Étudiant en 2ᵉ année de BTS SIO au Lycée Gustave Eiffel (Bordeaux). 
+                    Je recherche une alternance pour septembre 2027 afin de poursuivre vers le métier d'architecte réseaux et cybersécurité.
+                </p>
+                <div class="hero-actions">
+                    <a href="#realisations" class="btn btn-primary">Explorer mes réalisations E4</a>
+                    <a href="#documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
+                </div>
             </div>
+
+            <!-- Planche photographique éditoriale (Terre rouge & rivière) -->
+            <figure class="hero-photo-frame">
+                <div class="photo-viewport">
+                    <img src="images/nc-dumbea.jpg" alt="Paysage de terre rouge latéritique et rivière en Nouvelle-Calédonie" loading="eager">
+                </div>
+                <figcaption class="photo-caption">
+                    <span>01 // GRAND SUD • NC</span>
+                    <span>LATÉRITE & MAQUIS</span>
+                </figcaption>
+            </figure>
         </div>
+
+        <!-- Frise géométrique inspirée du tapa -->
+        <div class="tapa-divider" aria-hidden="true"></div>
     </header>
 
     <main class="container">
 
         <!-- Section Profil, Parcours & Projet Pro -->
         <section id="profil" class="section">
-            <h2>Profil, Parcours & Projet Professionnel</h2>
+            <div class="section-header">
+                <span class="section-index">01</span>
+                <h2>Profil, Parcours & Projet Professionnel</h2>
+            </div>
             <div class="card profil-grid">
-                <div>
+                <div class="profil-story">
                     <h3>Parcours académique</h3>
                     <p>
                         Titulaire d'un <strong>Baccalauréat Général</strong> (spécialités Sciences de l'Ingénieur et Physique-Chimie, option Mathématiques Complémentaires) obtenu au Lycée du Mont-Dore en Nouvelle-Calédonie (2024), j'ai validé un premier semestre de <strong>Licence Informatique</strong> à l'Université de la Nouvelle-Calédonie avant de rejoindre Bordeaux pour suivre le <strong>BTS SIO option SISR</strong> au Lycée Gustave Eiffel (2025–2027), une formation concrète et tournée vers la pratique des infrastructures.
                     </p>
-                    <p>
+                    <p class="distinction-note">
                         <strong>Résultats :</strong> Félicitations du conseil de classe aux semestres S1, S2 et S3.
                     </p>
                     <h3>Projet d'alternance — Septembre 2027</h3>
@@ -59,7 +89,12 @@
                         Je recherche un contrat d'apprentissage sur la métropole bordelaise en administration systèmes, réseaux ou cybersécurité pour intégrer le <strong>cycle ingénieur Réseaux & Informatique de l'ENSEIRB-MATMECA</strong> (3 ans) ou, à défaut, une formation Bac+3 en 1 an (<strong>Licence Pro ADSILLH</strong> à l'Université de Bordeaux ou <strong>BUT R&T parcours ASUR</strong> à l'IUT des Pays de l'Adour).
                     </p>
                 </div>
-                <div class="profil-infos">
+                <aside class="profil-infos">
+                    <figure class="aside-photo">
+                        <img src="images/nc-ile.jpg" alt="Route côtière bordée de pins colonnaires et cocotiers en Nouvelle-Calédonie" loading="lazy">
+                        <figcaption>TRAJECTOIRE // NC ➔ BORDEAUX</figcaption>
+                    </figure>
+                    <div class="infos-header">Fiche signalétique</div>
                     <ul>
                         <li><strong>Mobilité :</strong> Bordeaux et métropole bordelaise (33)</li>
                         <li><strong>Formation :</strong> BTS SIO SISR (2025–2027)</li>
@@ -68,15 +103,19 @@
                         <li><strong>Téléphone :</strong> 06 59 05 80 62</li>
                         <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/romeo-dive" target="_blank" rel="noopener noreferrer">linkedin.com/in/romeo-dive</a></li>
                     </ul>
-                </div>
+                </aside>
             </div>
         </section>
 
         <!-- Section Compétences & Certifications -->
         <section id="competences" class="section">
-            <h2>Compétences Techniques & Certifications</h2>
+            <div class="section-header">
+                <span class="section-index">02</span>
+                <h2>Compétences Techniques & Certifications</h2>
+            </div>
             <div class="grid-3">
-                <div class="card">
+                <div class="card skill-card">
+                    <span class="card-num">DOMAINE A</span>
                     <h3>Systèmes, Virtualisation & Conteneurs</h3>
                     <ul class="tag-list">
                         <li>Windows Server (2025) & postes clients Windows</li>
@@ -85,7 +124,8 @@
                         <li>Scripting & Conteneurisation : PowerShell, Bash, Docker</li>
                     </ul>
                 </div>
-                <div class="card">
+                <div class="card skill-card">
+                    <span class="card-num">DOMAINE B</span>
                     <h3>Annuaires, Droits & Réseaux</h3>
                     <ul class="tag-list">
                         <li>Windows / Samba Active Directory, OU, GPO, LDAPS</li>
@@ -94,7 +134,8 @@
                         <li>Services : DNS (Bind9), DHCP (Kea), NTP, SSH, SFTP, vsFTPd, LAMP, HAProxy</li>
                     </ul>
                 </div>
-                <div class="card">
+                <div class="card skill-card">
+                    <span class="card-num">DOMAINE C</span>
                     <h3>Sécurité, Haute Disponibilité & ITIL</h3>
                     <ul class="tag-list">
                         <li>Pare-feux pfSense / OPNsense, DMZ hiérarchisée</li>
@@ -109,15 +150,15 @@
             <div class="card certif-box">
                 <h3>Certifications & Formations complémentaires</h3>
                 <div class="grid-3">
-                    <div>
+                    <div class="certif-item">
                         <strong class="certif-org">Cisco Networking Academy</strong>
                         <p class="certif-detail">Networking Basics, Introduction to Cybersecurity, Cyber Threat Management, CCNA (en cours)</p>
                     </div>
-                    <div>
+                    <div class="certif-item">
                         <strong class="certif-org">ANSSI & CNIL</strong>
                         <p class="certif-detail">MOOC SecNumacadémie, MOOC RGPD</p>
                     </div>
-                    <div>
+                    <div class="certif-item">
                         <strong class="certif-org">Microsoft</strong>
                         <p class="certif-detail">AI Skills Fest 2026, MOOC Azure</p>
                     </div>
@@ -125,15 +166,24 @@
             </div>
         </section>
 
+        <!-- Bandeau panoramique Lagon & Falaises coralliennes -->
+        <figure class="panoramic-banner" aria-label="Paysage côtier de Maré en Nouvelle-Calédonie">
+            <img src="images/nc-mare.jpg" alt="Falaises coralliennes et eau turquoise du lagon de Maré en Nouvelle-Calédonie" loading="lazy">
+            <figcaption class="banner-tag">21°31'S 167°59'E // LAGON & CORAIL — ÎLES LOYAUTÉ</figcaption>
+        </figure>
+
         <!-- Section Réalisations E4 (Classées en 4 parties) -->
         <section id="realisations" class="section">
-            <h2>Réalisations Professionnelles (Épreuve E4)</h2>
+            <div class="section-header">
+                <span class="section-index">03</span>
+                <h2>Réalisations Professionnelles (Épreuve E4)</h2>
+            </div>
             <p class="section-intro">Présentation structurée des situations professionnelles réalisées en formation, en milieu professionnel et dans le cadre de mes projets personnels.</p>
 
             <!-- PARTIE 1 : EN COURS DE FORMATION -->
             <h3 class="category-title">1. Réalisations en cours de formation (Ateliers de Professionnalisation)</h3>
             <div class="grid-2">
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
                         <h4>AP 2.1 — Projet Strife</h4>
@@ -150,7 +200,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte CND / M2L</span>
                         <h4>AP 2.2 — Aux Claviers Citoyens</h4>
@@ -166,7 +216,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
                         <h4>AP 2.3 — Projet FlexOffice</h4>
@@ -182,7 +232,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
                         <h4>AP 2.4 — Projet Assiz</h4>
@@ -198,7 +248,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
                         <h4>AP 3.1 — Projet GPOPU</h4>
@@ -215,7 +265,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte GSB</span>
                         <h4>AP 3.2 — Projet Navajo</h4>
@@ -232,7 +282,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-ap">
                     <div class="project-header">
                         <span class="project-tag">Atelier de Professionnalisation • Contexte M2L</span>
                         <h4>AP 4.1 — Projet DMZ</h4>
@@ -254,7 +304,7 @@
             <h3 class="category-title">2. Réalisations en milieu professionnel en cours de première année</h3>
             <div class="grid-2">
                 <!-- Stage 1re année - Gestion des droits et Google Agenda -->
-                <article class="card project-card">
+                <article class="card project-card type-stage">
                     <div class="project-header">
                         <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
                         <h4>Gestion des droits et Google Agenda (AP_STAGE_S.1)</h4>
@@ -271,7 +321,7 @@
                 </article>
 
                 <!-- Stage 1re année - Veille + Développement personnel -->
-                <article class="card project-card">
+                <article class="card project-card type-stage">
                     <div class="project-header">
                         <span class="project-tag stage">Stage 1ʳᵉ année — Mai 2026 à Juin 2026 (Groupe Cassous, Mérignac)</span>
                         <h4>Veille + Développement personnel (AP_STAGE_S.2)</h4>
@@ -292,7 +342,7 @@
             <!-- PARTIE 3 : EN MILIEU PROFESSIONNEL (2E ANNÉE) -->
             <h3 class="category-title">3. Réalisations en milieu professionnel en cours de seconde année</h3>
             <div class="grid-2">
-                <article class="card project-card">
+                <article class="card project-card type-stage">
                     <div class="project-header">
                         <span class="project-tag stage">Stage 2ᵉ année — Janvier 2027 à Mars 2027 (Groupe Cassous, Mérignac) • À venir</span>
                         <h4>Ticketing</h4>
@@ -308,7 +358,7 @@
             <!-- PARTIE 4 : RÉALISATIONS PERSONNELLES -->
             <h3 class="category-title">4. Réalisations personnelles</h3>
             <div class="grid-2">
-                <article class="card project-card">
+                <article class="card project-card type-perso">
                     <div class="project-header">
                         <span class="project-tag perso">Homelab & Auto-hébergement</span>
                         <h4>Administration & sécurisation d'un serveur NAS Synology</h4>
@@ -327,7 +377,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-perso">
                     <div class="project-header">
                         <span class="project-tag perso">Développement Web & Déploiement</span>
                         <h4>Site vitrine BTS SIO SISR (Lycée Gustave Eiffel) & Portfolio</h4>
@@ -343,7 +393,7 @@
                     </div>
                 </article>
 
-                <article class="card project-card">
+                <article class="card project-card type-perso">
                     <div class="project-header">
                         <span class="project-tag perso">Veille & Auto-formation</span>
                         <h4>Veille technologique via agrégateur de flux RSS</h4>
@@ -366,23 +416,35 @@
 
         <!-- Section Veille Technologique -->
         <section id="veille" class="section">
-            <h2>Veille Technologique</h2>
-            <div class="card">
-                <h3>Outil et flux suivis</h3>
-                <p>
-                    Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
-                </p>
-                <ul class="veille-sources">
-                    <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
-                    <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
-                    <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
-                </ul>
+            <div class="section-header">
+                <span class="section-index">04</span>
+                <h2>Veille Technologique</h2>
+            </div>
+            <div class="card veille-grid">
+                <div class="veille-content">
+                    <h3>Outil et flux suivis</h3>
+                    <p>
+                        Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
+                    </p>
+                    <ul class="veille-sources">
+                        <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
+                        <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
+                        <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
+                    </ul>
+                </div>
+                <figure class="veille-photo">
+                    <img src="images/nc-veau.jpg" alt="Vue aérienne de la mangrove du Cœur de Voh en Nouvelle-Calédonie" loading="lazy">
+                    <figcaption>20°56'S 164°42'E // VOH • FLUX & RÉSEAUX</figcaption>
+                </figure>
             </div>
         </section>
 
         <!-- Section Documents E4 -->
         <section id="documents" class="section">
-            <h2>Documents Officiels Épreuve E4</h2>
+            <div class="section-header">
+                <span class="section-index">05</span>
+                <h2>Documents Officiels Épreuve E4</h2>
+            </div>
             <div class="card docs-box">
                 <p>Accès direct à mon Curriculum Vitae et à mon tableau de synthèse officiel (déposés dans le dossier <code>docs/</code> du dépôt) :</p>
                 <div class="docs-actions">
@@ -396,8 +458,9 @@
 
     <!-- Pied de page & Mentions légales -->
     <footer class="footer">
-        <div class="container">
-            <p><strong>Portfolio BTS SIO SISR — Roméo Dive</strong> | <a href="bts-sio.html">Retour vers le site BTS SIO Lycée Gustave Eiffel</a></p>
+        <div class="tapa-divider" aria-hidden="true"></div>
+        <div class="container footer-inner">
+            <p class="footer-title"><strong>Portfolio BTS SIO SISR — Roméo Dive</strong> | <a href="bts-sio.html">Retour vers le site BTS SIO Lycée Gustave Eiffel</a></p>
             <p class="legal">
                 <strong>Mentions légales :</strong> Site personnel édité par Roméo Dive à des fins pédagogiques et professionnelles dans le cadre de l'épreuve E4 du BTS SIO. 
                 Hébergement : GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis). 
