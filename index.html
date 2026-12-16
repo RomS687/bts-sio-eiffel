@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio professionnel BTS SIO option SISR de Roméo Dive - Administration systèmes, réseaux et cybersécurité.">
+    <meta name="description" content="Portfolio personnel et professionnel de Roméo Dive.">
     <meta name="author" content="Roméo Dive">
-    <title>Portfolio SISR | Roméo Dive - BTS SIO</title>
+    <title>Portfolio | Roméo Dive</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -13,12 +13,12 @@
 </head>
 <body>
 
-    <!-- Barre de navigation fixe (fonctionnement multi-pages) -->
+    <!-- Barre de navigation fixe (navigation par pages dans le même onglet) -->
     <nav class="navbar" aria-label="Navigation principale">
         <div class="nav-container">
             <a href="#accueil" class="nav-logo" data-page="accueil">
                 <span class="logo-mark" aria-hidden="true"></span>
-                Roméo Dive <span>// SISR</span>
+                Roméo Dive <span>// Portfolio</span>
             </a>
             <ul class="nav-links">
                 <li><a href="#accueil" data-page="accueil" class="is-active">Accueil</a></li>
@@ -27,6 +27,7 @@
                 <li><a href="#realisations" data-page="realisations">Réalisations E4</a></li>
                 <li><a href="#veille" data-page="veille">Veille</a></li>
                 <li><a href="#documents" data-page="documents">Documents</a></li>
+                <li><a href="#mentions-legales" data-page="mentions-legales">Mentions légales</a></li>
             </ul>
         </div>
     </nav>
@@ -38,16 +39,15 @@
         <header class="hero">
             <div class="container hero-layout">
                 <div class="hero-main">
-                    <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
-                    <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
+                    <span class="badge">Portfolio personnel</span>
+                    <h1>Bienvenue sur mon portfolio</h1>
                     <p class="hero-subtitle">
-                        Étudiant en 2ᵉ année de BTS SIO au Lycée Gustave Eiffel (Bordeaux). 
-                        Je recherche une alternance pour septembre 2027 afin de poursuivre vers le métier d'architecte réseaux et cybersécurité.
+                        Ce site rassemble mon parcours, mes compétences, mes réalisations, ma veille ainsi que l'ensemble de mes documents. Utilisez le menu en haut de la page ou les raccourcis ci-dessous pour naviguer entre les différents onglets.
                     </p>
                     <div class="hero-actions">
-                        <a href="#realisations" data-page="realisations" class="btn btn-primary">Explorer mes réalisations E4</a>
-                        <a href="#qui-suis-je" data-page="qui-suis-je" class="btn btn-secondary">Découvrir mon parcours</a>
-                        <a href="#documents" data-page="documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
+                        <a href="#qui-suis-je" data-page="qui-suis-je" class="btn btn-primary">Qui suis-je ?</a>
+                        <a href="#realisations" data-page="realisations" class="btn btn-secondary">Voir mes réalisations</a>
+                        <a href="#documents" data-page="documents" class="btn btn-secondary">Documents</a>
                     </div>
                 </div>
             </div>
@@ -56,26 +56,44 @@
 
         <main class="container home-overview">
             <div class="section-header">
-                <h2>Accès rapide au portfolio</h2>
+                <h2>Présentation des onglets & accès rapide</h2>
             </div>
             <div class="grid-3">
                 <a href="#qui-suis-je" data-page="qui-suis-je" class="card nav-card">
                     <span class="card-label">PROFIL</span>
                     <h3>Qui suis-je ?</h3>
-                    <p>Mon histoire depuis la Nouvelle-Calédonie, mes passions, mon parcours scolaire et mon projet d'alternance pour 2027.</p>
-                    <span class="card-cta">Ouvrir la page →</span>
+                    <p>Mon histoire depuis la Nouvelle-Calédonie, mes passions, mon parcours et quelques photos de chez moi.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
                 </a>
                 <a href="#competences" data-page="competences" class="card nav-card">
-                    <span class="card-label">TECHNIQUE</span>
-                    <h3>Compétences & Certifications</h3>
-                    <p>Administration Windows Server et Linux, réseaux, sécurité (pfSense, PKI, VPN) et certifications Cisco, ANSSI et Microsoft.</p>
-                    <span class="card-cta">Ouvrir la page →</span>
+                    <span class="card-label">SAVOIR-FAIRE</span>
+                    <h3>Compétences</h3>
+                    <p>Un aperçu de mes domaines de maîtrise, des outils que j'utilise et des certifications que j'ai validées.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
                 </a>
                 <a href="#realisations" data-page="realisations" class="card nav-card">
-                    <span class="card-label">ÉPREUVE E4</span>
-                    <h3>Réalisations Professionnelles</h3>
-                    <p>Ateliers de professionnalisation (AP 2.1 à 4.1), missions de stage chez Groupe Cassous et projets personnels (NAS, veille).</p>
-                    <span class="card-cta">Ouvrir la page →</span>
+                    <span class="card-label">PROJETS</span>
+                    <h3>Réalisations E4</h3>
+                    <p>Les projets menés en formation, mes expériences de stage et mes travaux personnels avec leurs fiches associées.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
+                </a>
+                <a href="#veille" data-page="veille" class="card nav-card">
+                    <span class="card-label">ACTUALITÉ</span>
+                    <h3>Veille</h3>
+                    <p>Les outils et les sources que je consulte au quotidien pour suivre l'évolution des technologies.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
+                </a>
+                <a href="#documents" data-page="documents" class="card nav-card">
+                    <span class="card-label">FICHIERS</span>
+                    <h3>Documents</h3>
+                    <p>Accès direct au téléchargement de mon CV et de mon tableau de synthèse au format PDF.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
+                </a>
+                <a href="#mentions-legales" data-page="mentions-legales" class="card nav-card">
+                    <span class="card-label">INFORMATIONS</span>
+                    <h3>Mentions légales</h3>
+                    <p>Informations relatives à l'éditeur du site, à l'hébergement et au respect des données personnelles.</p>
+                    <span class="card-cta">Ouvrir l'onglet →</span>
                 </a>
             </div>
         </main>
@@ -305,7 +323,7 @@
                             <span>Debian 12</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap2-1-strife/Fiche_RP_AP2-1_Strife.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap2-1-strife/Fiche_RP_AP2-1_Strife.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
 
@@ -321,7 +339,7 @@
                             <span>Hébergement applicatif</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap2-2-aux-claviers-citoyens/Fiche_RP_AP2-2_Aux_Claviers_Citoyens.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap2-2-aux-claviers-citoyens/Fiche_RP_AP2-2_Aux_Claviers_Citoyens.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
 
@@ -337,7 +355,7 @@
                             <span>Sauvegarde & Archivage</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap2-3-flexoffice/Fiche_RP_AP2-3_FlexOffice.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap2-3-flexoffice/Fiche_RP_AP2-3_FlexOffice.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
 
@@ -353,7 +371,7 @@
                             <span>Chef d'équipe</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap2-4-assiz/Fiche_RP_AP2-4_Assiz.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap2-4-assiz/Fiche_RP_AP2-4_Assiz.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
 
@@ -370,7 +388,7 @@
                             <span>DNS / DHCP / pfSense</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap3-1-gpopu/Fiche_RP_AP3-1_GPOPU.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap3-1-gpopu/Fiche_RP_AP3-1_GPOPU.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP — GPOPU (PDF) →</a>
                         </div>
                     </article>
 
@@ -387,7 +405,7 @@
                             <span>LDAPS</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap3-2-navajo/Fiche_RP_AP3-2_Navajo.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap3-2-navajo/Fiche_RP_AP3-2_Navajo.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP — Navajo (PDF) →</a>
                         </div>
                     </article>
 
@@ -404,7 +422,7 @@
                             <span>PKI</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap4-1-dmz/Fiche_RP_AP4-1_DMZ.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap4-1-dmz/Fiche_RP_AP4-1_DMZ.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
                 </div>
@@ -424,7 +442,7 @@
                             <span>Administration Google Workspace</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap-stage1-gestion_droits-google_agenda/Fiche_RP_Stage1_Gestion_Droits_Google_Agenda.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap-stage1-gestion_droits-google_agenda/Fiche_RP_Stage1_Gestion_Droits_Google_Agenda.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                         </div>
                     </article>
 
@@ -440,7 +458,7 @@
                             <span>Certifications (Cisco, Microsoft)</span>
                         </div>
                         <div class="project-links">
-                            <a href="realisations/ap-stage1-veille_developpement_personnel/Fiche_RP_Stage1_Veille_Dev_Perso.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/ap-stage1-veille_developpement_personnel/Fiche_RP_Stage1_Veille_Dev_Perso.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                             <a href="#veille" data-page="veille" class="project-link">Voir ma veille →</a>
                         </div>
                     </article>
@@ -479,7 +497,7 @@
                         <div class="project-links">
                             <a href="https://quickconnect.to/waizend" target="_blank" rel="noopener noreferrer" class="project-link">Accéder au NAS (QuickConnect) →</a>
                             <!-- Décommenter une fois Fiche_RP_Homelab_NAS.pdf créée :
-                            <a href="realisations/homelab-nas/Fiche_RP_Homelab_NAS.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/homelab-nas/Fiche_RP_Homelab_NAS.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                             -->
                         </div>
                     </article>
@@ -513,7 +531,7 @@
                         </div>
                         <div class="project-links">
                             <!-- Décommenter une fois Fiche_RP_Veille_RSS.pdf créée :
-                            <a href="realisations/veille_rss/Fiche_RP_Veille_RSS.pdf" target="_blank" class="project-link">Fiche RP →</a>
+                            <a href="realisations/veille_rss/Fiche_RP_Veille_RSS.pdf" target="_blank" rel="noopener noreferrer" class="project-link">Fiche RP (PDF) →</a>
                             -->
                             <a href="#veille" data-page="veille" class="project-link">Sources RSS →</a>
                         </div>
@@ -559,24 +577,67 @@
                 <div class="card docs-box">
                     <p>Accès direct à mon Curriculum Vitae et à mon tableau de synthèse officiel (déposés dans le dossier <code>docs/</code> du dépôt) :</p>
                     <div class="docs-actions">
-                        <a href="docs/CV_Romeo-Dive.pdf" target="_blank" class="btn btn-primary">Télécharger mon CV (PDF)</a>
-                        <a href="docs/Tableau_Synthese_E4.pdf" target="_blank" class="btn btn-secondary">Télécharger le Tableau de synthèse E4 (PDF)</a>
+                        <a href="docs/CV_Romeo-Dive.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Télécharger mon CV (PDF)</a>
+                        <a href="docs/Tableau_Synthese_E4.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Télécharger le Tableau de synthèse E4 (PDF)</a>
                     </div>
                 </div>
             </section>
         </main>
     </div>
 
-    <!-- Pied de page & Mentions légales -->
+    <!-- =====================================================================
+         PAGE : MENTIONS LÉGALES
+         ===================================================================== -->
+    <div id="page-mentions-legales" class="page-view">
+        <main class="container">
+            <section class="section">
+                <div class="section-header">
+                    <h2>Mentions légales</h2>
+                </div>
+                <div class="grid-2">
+                    <div class="card legal-card">
+                        <span class="card-label">ÉDITION</span>
+                        <h3>Éditeur du site</h3>
+                        <p>
+                            Le présent site est un portfolio personnel édité par <strong>Roméo Dive</strong> à des fins pédagogiques et professionnelles.<br>
+                            Contact : <a href="mailto:romeodive.pro@gmail.com">romeodive.pro@gmail.com</a>
+                        </p>
+                    </div>
+
+                    <div class="card legal-card">
+                        <span class="card-label">HÉBERGEMENT</span>
+                        <h3>Hébergeur</h3>
+                        <p>
+                            Site hébergé via <strong>GitHub Pages</strong><br>
+                            GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.
+                        </p>
+                    </div>
+
+                    <div class="card legal-card">
+                        <span class="card-label">VIE PRIVÉE</span>
+                        <h3>Données personnelles & cookies</h3>
+                        <p>
+                            Aucune donnée personnelle n'est collectée ni stockée par ce site. Aucun cookie traceur ni outil de suivi publicitaire n'est utilisé.
+                        </p>
+                    </div>
+
+                    <div class="card legal-card">
+                        <span class="card-label">CONTENUS</span>
+                        <h3>Propriété intellectuelle</h3>
+                        <p>
+                            L'ensemble des textes et documents présentés sur ce portfolio est la propriété de son auteur, sauf mention contraire. Les photographies d'illustration de Nouvelle-Calédonie sont issues de banques d'images libres de droits.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Pied de page -->
     <footer class="footer">
         <div class="tapa-divider" aria-hidden="true"></div>
         <div class="container footer-inner">
-            <p class="footer-title"><strong>Portfolio BTS SIO SISR — Roméo Dive</strong> | <a href="bts-sio.html">Retour vers le site BTS SIO Lycée Gustave Eiffel</a></p>
-            <p class="legal">
-                <strong>Mentions légales :</strong> Site personnel édité par Roméo Dive à des fins pédagogiques et professionnelles dans le cadre de l'épreuve E4 du BTS SIO. 
-                Hébergement : GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis). 
-                Aucune donnée personnelle n'est collectée ni aucun cookie traceur utilisé.
-            </p>
+            <p class="footer-title">Portfolio Roméo Dive</p>
         </div>
     </footer>
 

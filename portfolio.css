@@ -160,12 +160,13 @@ code {
     list-style: none;
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 18px;
+    white-space: nowrap;
 }
 
 .nav-links a {
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.86rem;
     font-weight: 600;
     color: var(--ink-secondary);
     padding: 6px 2px;
@@ -762,6 +763,25 @@ code {
     gap: 14px;
 }
 
+/* --- Section : Mentions légales --- */
+.legal-card {
+    border-top: 3px solid var(--accent-laterite);
+}
+
+.legal-card h3 {
+    font-size: 1.12rem;
+    margin-bottom: 10px;
+}
+
+.legal-card p {
+    font-size: 0.94rem;
+    color: var(--ink-secondary);
+}
+
+.legal-card strong {
+    color: var(--ink-primary);
+}
+
 /* --- Pied de page --- */
 .footer {
     margin-top: 64px;
@@ -769,34 +789,19 @@ code {
 }
 
 .footer-inner {
-    padding: 32px 24px 42px;
+    padding: 24px;
+    text-align: center;
 }
 
 .footer-title {
-    margin-bottom: 12px;
+    font-family: var(--font-display);
+    font-weight: 600;
     font-size: 0.96rem;
-}
-
-.legal {
-    font-size: 0.84rem;
     color: var(--ink-secondary);
-    max-width: 880px;
 }
 
 /* --- Responsive Mobile & Tablette --- */
-@media (max-width: 900px) {
-    .profil-grid,
-    .grid-3,
-    .grid-2 {
-        grid-template-columns: 1fr;
-    }
-
-    .portrait-frame {
-        max-width: 280px;
-    }
-}
-
-@media (max-width: 720px) {
+@media (max-width: 960px) {
     .nav-container {
         height: auto;
         padding: 12px 16px;
@@ -810,9 +815,22 @@ code {
         overflow-x: auto;
         gap: 16px;
         padding-bottom: 4px;
-        white-space: nowrap;
+    }
+}
+
+@media (max-width: 900px) {
+    .profil-grid,
+    .grid-3,
+    .grid-2 {
+        grid-template-columns: 1fr;
     }
 
+    .portrait-frame {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 720px) {
     .hero-main {
         padding-left: 16px;
     }
