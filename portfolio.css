@@ -11,7 +11,7 @@
     --ink-muted: #46504D;        /* Texte secondaire haute lisibilité */
     --accent-lagoon: #0B556A;    /* Bleu lagon profond */
     --accent-lagoon-hover: #073B4B;
-    --accent-laterite: #B54926;  /* Terre rouge / latérite (Grand Terre) */
+    --accent-laterite: #B54926;  /* Terre rouge / latérite */
     --accent-niaouli: #3B6351;   /* Vert forêt sèche / niaouli */
     --border-line: #CFC7B8;      /* Filet structurel */
     --font-display: 'Space Grotesk', sans-serif;
@@ -154,36 +154,20 @@ code {
     border-bottom-color: var(--accent-laterite);
 }
 
-/* --- En-tête Hero asymétrique --- */
+/* --- En-tête Hero --- */
 .hero {
-    padding-top: 52px;
+    padding-top: 64px;
     background: var(--bg-sand);
 }
 
 .hero-layout {
-    display: grid;
-    grid-template-columns: 1.25fr 0.75fr;
-    gap: 44px;
-    align-items: center;
-    padding-bottom: 54px;
+    padding-bottom: 64px;
 }
 
-.hero-coords {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-    font-family: var(--font-mono);
-    font-size: 0.76rem;
-    color: var(--ink-muted);
-    margin-bottom: 18px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--border-line);
-}
-
-.coord-sep {
-    color: var(--accent-laterite);
-    font-weight: 600;
+.hero-main {
+    max-width: 820px;
+    padding-left: 24px;
+    border-left: 4px solid var(--accent-laterite);
 }
 
 .badge {
@@ -196,67 +180,27 @@ code {
     border: 1px solid var(--accent-lagoon);
     padding: 5px 12px;
     border-radius: 2px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: clamp(2.1rem, 4vw, 3.05rem);
+    font-size: clamp(2.2rem, 4.3vw, 3.25rem);
     font-weight: 700;
     margin-bottom: 20px;
     color: var(--ink-basalt);
 }
 
 .hero-subtitle {
-    font-size: 1.05rem;
+    font-size: 1.08rem;
     color: var(--ink-muted);
-    max-width: 600px;
-    margin-bottom: 30px;
+    max-width: 650px;
+    margin-bottom: 32px;
 }
 
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 14px;
-}
-
-/* --- Planche photographique du Hero --- */
-.hero-photo-frame {
-    background: var(--bg-card);
-    border: 1.5px solid var(--ink-basalt);
-    box-shadow: 7px 7px 0 var(--ink-basalt);
-    padding: 10px 10px 0;
-}
-
-.photo-viewport {
-    overflow: hidden;
-    border: 1px solid var(--ink-basalt);
-    aspect-ratio: 4 / 3.4;
-    background: var(--bg-recess);
-}
-
-.photo-viewport img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 65%;
-    display: block;
-    filter: contrast(1.03) saturate(0.95);
-}
-
-.photo-caption {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 9px 2px;
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    color: var(--ink-muted);
-    letter-spacing: 0.03em;
-}
-
-.photo-caption span:last-child {
-    color: var(--accent-laterite);
-    font-weight: 600;
 }
 
 /* --- Boutons architecturaux --- */
@@ -350,10 +294,10 @@ code {
     gap: 22px;
 }
 
-/* --- Section 01 : Profil & Parcours --- */
+/* --- Section 01 : Qui suis-je ? --- */
 .profil-grid {
     display: grid;
-    grid-template-columns: 1.4fr 0.9fr;
+    grid-template-columns: 1.45fr 0.85fr;
     gap: 32px;
     border-top: 3px solid var(--accent-lagoon);
 }
@@ -382,31 +326,8 @@ code {
 .profil-infos {
     background: var(--bg-sand);
     border: 1px solid var(--border-line);
-    padding: 16px;
+    padding: 20px;
     align-self: start;
-}
-
-.aside-photo {
-    margin-bottom: 16px;
-    border: 1px solid var(--ink-basalt);
-    background: var(--bg-card);
-}
-
-.aside-photo img {
-    width: 100%;
-    aspect-ratio: 16 / 9.5;
-    object-fit: cover;
-    display: block;
-    filter: contrast(1.03) saturate(0.95);
-}
-
-.aside-photo figcaption {
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    color: var(--ink-muted);
-    padding: 5px 8px;
-    border-top: 1px solid var(--border-line);
-    letter-spacing: 0.03em;
 }
 
 .infos-header {
@@ -416,8 +337,8 @@ code {
     letter-spacing: 0.06em;
     color: var(--accent-laterite);
     font-weight: 600;
-    padding-bottom: 8px;
-    margin-bottom: 12px;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
     border-bottom: 1px solid var(--border-line);
 }
 
@@ -425,11 +346,65 @@ code {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    font-size: 0.91rem;
+    gap: 11px;
+    font-size: 0.92rem;
 }
 
 .profil-infos li strong {
+    color: var(--ink-basalt);
+}
+
+/* --- Galerie Nouvelle-Calédonie dans "Qui suis-je ?" --- */
+.nc-gallery-block {
+    margin-top: 32px;
+}
+
+.gallery-title {
+    font-size: 1.15rem;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent-laterite);
+    color: var(--ink-basalt);
+}
+
+.nc-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.nc-photo-card {
+    background: var(--bg-card);
+    border: 1.5px solid var(--ink-basalt);
+    padding: 8px 8px 0;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nc-photo-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 0 var(--ink-basalt);
+}
+
+.nc-photo-viewport {
+    overflow: hidden;
+    border: 1px solid var(--border-line);
+    aspect-ratio: 4 / 3;
+    background: var(--bg-recess);
+}
+
+.nc-photo-viewport img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.03) saturate(0.96);
+}
+
+.nc-photo-card figcaption {
+    padding: 9px 4px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
     color: var(--ink-basalt);
 }
 
@@ -495,37 +470,6 @@ code {
 .certif-detail {
     font-size: 0.9rem;
     color: var(--ink-muted);
-}
-
-/* --- Bandeau panoramique Lagon --- */
-.panoramic-banner {
-    margin-top: 52px;
-    position: relative;
-    border: 1.5px solid var(--ink-basalt);
-    background: var(--bg-card);
-    overflow: hidden;
-}
-
-.panoramic-banner img {
-    width: 100%;
-    height: 175px;
-    object-fit: cover;
-    object-position: center 58%;
-    display: block;
-    filter: contrast(1.03) saturate(0.92);
-}
-
-.banner-tag {
-    position: absolute;
-    bottom: 10px;
-    right: 12px;
-    background: rgba(244, 239, 230, 0.92);
-    color: var(--ink-basalt);
-    border: 1px solid var(--ink-basalt);
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    padding: 4px 10px;
-    letter-spacing: 0.03em;
 }
 
 /* --- Section 03 : Réalisations E4 --- */
@@ -642,15 +586,11 @@ code {
 }
 
 /* --- Section 04 : Veille Technologique --- */
-.veille-grid {
-    display: grid;
-    grid-template-columns: 1.45fr 0.75fr;
-    gap: 28px;
-    align-items: center;
+.veille-card {
     border-left: 4px solid var(--accent-laterite);
 }
 
-.veille-content h3 {
+.veille-card h3 {
     font-size: 1.12rem;
     margin-bottom: 10px;
 }
@@ -674,28 +614,6 @@ code {
     left: 0;
     color: var(--accent-laterite);
     font-weight: bold;
-}
-
-.veille-photo {
-    border: 1px solid var(--ink-basalt);
-    background: var(--bg-sand);
-}
-
-.veille-photo img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    display: block;
-    filter: contrast(1.03) saturate(0.95);
-}
-
-.veille-photo figcaption {
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    color: var(--ink-muted);
-    padding: 6px 8px;
-    border-top: 1px solid var(--border-line);
-    letter-spacing: 0.03em;
 }
 
 /* --- Section 05 : Documents E4 --- */
@@ -742,20 +660,10 @@ code {
 
 /* --- Responsive Mobile & Tablette --- */
 @media (max-width: 900px) {
-    .hero-layout,
     .profil-grid,
-    .veille-grid,
     .grid-3,
     .grid-2 {
         grid-template-columns: 1fr;
-    }
-
-    .hero-photo-frame {
-        max-width: 440px;
-    }
-
-    .panoramic-banner img {
-        height: 130px;
     }
 }
 
@@ -776,14 +684,15 @@ code {
         white-space: nowrap;
     }
 
-    .card {
-        padding: 20px;
+    .hero-main {
+        padding-left: 16px;
     }
 
-    .banner-tag {
-        position: static;
-        display: block;
-        border: none;
-        border-top: 1px solid var(--ink-basalt);
+    .nc-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 20px;
     }
 }

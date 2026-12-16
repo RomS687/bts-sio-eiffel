@@ -21,7 +21,7 @@
                 Roméo Dive <span>// SISR</span>
             </a>
             <ul class="nav-links">
-                <li><a href="#profil">Profil & Parcours</a></li>
+                <li><a href="#qui-suis-je">Qui suis-je ?</a></li>
                 <li><a href="#competences">Compétences</a></li>
                 <li><a href="#realisations">Réalisations E4</a></li>
                 <li><a href="#veille">Veille</a></li>
@@ -30,15 +30,10 @@
         </div>
     </nav>
 
-    <!-- En-tête Hero asymétrique -->
+    <!-- En-tête Hero -->
     <header id="accueil" class="hero">
         <div class="container hero-layout">
             <div class="hero-main">
-                <div class="hero-coords" aria-label="Parcours géographique">
-                    <span>22°16'S 166°30'E • MONT-DORE (NC)</span>
-                    <span class="coord-sep">➔</span>
-                    <span>44°50'N 0°34'W • BORDEAUX (33)</span>
-                </div>
                 <span class="badge">BTS SIO — Option SISR (Solutions d'Infrastructure, Systèmes et Réseaux)</span>
                 <h1>Administration Systèmes, Réseaux & Cybersécurité</h1>
                 <p class="hero-subtitle">
@@ -50,17 +45,6 @@
                     <a href="#documents" class="btn btn-secondary">CV & Tableau de synthèse</a>
                 </div>
             </div>
-
-            <!-- Planche photographique éditoriale (Terre rouge & rivière) -->
-            <figure class="hero-photo-frame">
-                <div class="photo-viewport">
-                    <img src="images/nc-dumbea.jpg" alt="Paysage de terre rouge latéritique et rivière en Nouvelle-Calédonie" loading="eager">
-                </div>
-                <figcaption class="photo-caption">
-                    <span>01 // GRAND SUD • NC</span>
-                    <span>LATÉRITE & MAQUIS</span>
-                </figcaption>
-            </figure>
         </div>
 
         <!-- Frise géométrique inspirée du tapa -->
@@ -69,12 +53,13 @@
 
     <main class="container">
 
-        <!-- Section Profil, Parcours & Projet Pro -->
-        <section id="profil" class="section">
+        <!-- Section 01 : Qui suis-je ? (Parcours, Projet Pro & Galerie Nouvelle-Calédonie) -->
+        <section id="qui-suis-je" class="section">
             <div class="section-header">
                 <span class="section-index">01</span>
-                <h2>Profil, Parcours & Projet Professionnel</h2>
+                <h2>Qui suis-je ?</h2>
             </div>
+
             <div class="card profil-grid">
                 <div class="profil-story">
                     <h3>Parcours académique</h3>
@@ -89,13 +74,11 @@
                         Je recherche un contrat d'apprentissage sur la métropole bordelaise en administration systèmes, réseaux ou cybersécurité pour intégrer le <strong>cycle ingénieur Réseaux & Informatique de l'ENSEIRB-MATMECA</strong> (3 ans) ou, à défaut, une formation Bac+3 en 1 an (<strong>Licence Pro ADSILLH</strong> à l'Université de Bordeaux ou <strong>BUT R&T parcours ASUR</strong> à l'IUT des Pays de l'Adour).
                     </p>
                 </div>
+
                 <aside class="profil-infos">
-                    <figure class="aside-photo">
-                        <img src="images/nc-ile.jpg" alt="Route côtière bordée de pins colonnaires et cocotiers en Nouvelle-Calédonie" loading="lazy">
-                        <figcaption>TRAJECTOIRE // NC ➔ BORDEAUX</figcaption>
-                    </figure>
                     <div class="infos-header">Fiche signalétique</div>
                     <ul>
+                        <li><strong>Origine :</strong> Nouvelle-Calédonie</li>
                         <li><strong>Mobilité :</strong> Bordeaux et métropole bordelaise (33)</li>
                         <li><strong>Formation :</strong> BTS SIO SISR (2025–2027)</li>
                         <li><strong>Distinction :</strong> Félicitations (S1, S2, S3)</li>
@@ -105,9 +88,43 @@
                     </ul>
                 </aside>
             </div>
+
+            <!-- Galerie photo Nouvelle-Calédonie -->
+            <div class="nc-gallery-block">
+                <h3 class="gallery-title">Nouvelle-Calédonie</h3>
+                <div class="nc-gallery-grid">
+                    <figure class="nc-photo-card">
+                        <div class="nc-photo-viewport">
+                            <img src="images/nc-dumbea.jpg" alt="Rivière de la Dumbéa et terre rouge en Nouvelle-Calédonie" loading="lazy">
+                        </div>
+                        <figcaption>Rivière de la Dumbéa — Nouvelle-Calédonie</figcaption>
+                    </figure>
+
+                    <figure class="nc-photo-card">
+                        <div class="nc-photo-viewport">
+                            <img src="images/nc-ile.jpg" alt="Route côtière bordée de pins colonnaires à l'Île des Pins" loading="lazy">
+                        </div>
+                        <figcaption>Île des Pins — Nouvelle-Calédonie</figcaption>
+                    </figure>
+
+                    <figure class="nc-photo-card">
+                        <div class="nc-photo-viewport">
+                            <img src="images/nc-mare.jpg" alt="Falaises coralliennes et lagon de Maré aux Îles Loyauté" loading="lazy">
+                        </div>
+                        <figcaption>Maré — Îles Loyauté</figcaption>
+                    </figure>
+
+                    <figure class="nc-photo-card">
+                        <div class="nc-photo-viewport">
+                            <img src="images/nc-veau.jpg" alt="Cœur de Voh en Province Nord, Nouvelle-Calédonie" loading="lazy">
+                        </div>
+                        <figcaption>Cœur de Voh — Province Nord</figcaption>
+                    </figure>
+                </div>
+            </div>
         </section>
 
-        <!-- Section Compétences & Certifications -->
+        <!-- Section 02 : Compétences & Certifications -->
         <section id="competences" class="section">
             <div class="section-header">
                 <span class="section-index">02</span>
@@ -166,13 +183,7 @@
             </div>
         </section>
 
-        <!-- Bandeau panoramique Lagon & Falaises coralliennes -->
-        <figure class="panoramic-banner" aria-label="Paysage côtier de Maré en Nouvelle-Calédonie">
-            <img src="images/nc-mare.jpg" alt="Falaises coralliennes et eau turquoise du lagon de Maré en Nouvelle-Calédonie" loading="lazy">
-            <figcaption class="banner-tag">21°31'S 167°59'E // LAGON & CORAIL — ÎLES LOYAUTÉ</figcaption>
-        </figure>
-
-        <!-- Section Réalisations E4 (Classées en 4 parties) -->
+        <!-- Section 03 : Réalisations E4 (Classées en 4 parties) -->
         <section id="realisations" class="section">
             <div class="section-header">
                 <span class="section-index">03</span>
@@ -414,32 +425,26 @@
             </div>
         </section>
 
-        <!-- Section Veille Technologique -->
+        <!-- Section 04 : Veille Technologique -->
         <section id="veille" class="section">
             <div class="section-header">
                 <span class="section-index">04</span>
                 <h2>Veille Technologique</h2>
             </div>
-            <div class="card veille-grid">
-                <div class="veille-content">
-                    <h3>Outil et flux suivis</h3>
-                    <p>
-                        Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
-                    </p>
-                    <ul class="veille-sources">
-                        <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
-                        <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
-                        <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
-                    </ul>
-                </div>
-                <figure class="veille-photo">
-                    <img src="images/nc-veau.jpg" alt="Vue aérienne de la mangrove du Cœur de Voh en Nouvelle-Calédonie" loading="lazy">
-                    <figcaption>20°56'S 164°42'E // VOH • FLUX & RÉSEAUX</figcaption>
-                </figure>
+            <div class="card veille-card">
+                <h3>Outil et flux suivis</h3>
+                <p>
+                    Pour assurer ma veille informatique et cybersécurité au quotidien, j'utilise une <strong>application de lecture de flux RSS sur iOS</strong> dans laquelle j'ai centralisé les flux suivants :
+                </p>
+                <ul class="veille-sources">
+                    <li><strong>CERT-FR :</strong> alertes de sécurité, avis sur les vulnérabilités et bulletins officiels de l'ANSSI.</li>
+                    <li><strong>IT-Connect :</strong> actualités systèmes et réseaux, tutoriels techniques et bonnes pratiques d'administration.</li>
+                    <li><strong>All CISA Advisories :</strong> bulletins d'alerte et recommandations de cybersécurité publiés par la CISA.</li>
+                </ul>
             </div>
         </section>
 
-        <!-- Section Documents E4 -->
+        <!-- Section 05 : Documents E4 -->
         <section id="documents" class="section">
             <div class="section-header">
                 <span class="section-index">05</span>
